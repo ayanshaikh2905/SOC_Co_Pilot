@@ -1,0 +1,981 @@
+IncidentId,AlertTitle,Category,MitreTechniques,SuspicionLevel,IpAddress,DeviceName,AccountUpn,CountryCode,IncidentGrade
+10001,Password Spray Attack Detected,CredentialAccess,T1110,0.95,104.21.3.195,WKSTN-0006,user010@corp.local,US,TruePositive
+10001,Malware Detected on Endpoint,DefenseEvasion,T1027,0.99,104.21.52.174,WKSTN-0053,user010@corp.local,US,TruePositive
+10002,Lateral Movement via SMB,LateralMovement,T1021,0.53,185.220.22.187,WKSTN-0021,user018@corp.local,RU,BenignPositive
+10002,Suspicious Scheduled Task,Persistence,T1053,0.62,185.220.150.213,WKSTN-0021,user015@corp.local,RU,BenignPositive
+10002,Suspicious Sign-in Activity,InitialAccess,T1078,0.33,185.220.22.187,WKSTN-0021,user015@corp.local,RU,BenignPositive
+10002,Shadow Copy Deletion Detected,Impact,T1490,0.41,185.220.176.155,WKSTN-0066,user018@corp.local,RU,BenignPositive
+10002,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.64,185.220.63.250,WKSTN-0021,user002@corp.local,RU,BenignPositive
+10002,Brute Force on Login Page,CredentialAccess,T1110,0.42,185.220.235.138,WKSTN-0021,user003@corp.local,RU,BenignPositive
+10002,Credential Dumping Attempt,CredentialAccess,T1003,0.4,185.220.193.21,WKSTN-0015,user039@corp.local,RU,BenignPositive
+10003,Suspicious Scheduled Task,Persistence,T1053,0.25,185.220.98.181,WKSTN-0016,user021@corp.local,RU,FalsePositive
+10003,Suspicious Sign-in Activity,InitialAccess,T1078,0.19,185.220.235.138,WKSTN-0038,user027@corp.local,RU,FalsePositive
+10003,DLL Side-Loading Detected,DefenseEvasion,T1574,0.14,185.220.193.21,WKSTN-0039,user012@corp.local,RU,FalsePositive
+10003,Credential Dumping Attempt,CredentialAccess,T1003,0.28,185.220.235.138,WKSTN-0006,user019@corp.local,RU,FalsePositive
+10003,Malware Detected on Endpoint,DefenseEvasion,T1027,0.18,185.220.150.213,WKSTN-0028,user029@corp.local,RU,FalsePositive
+10003,Recon Port Scan from Internal Host,Discovery,T1046,0.23,185.220.135.207,WKSTN-0006,user006@corp.local,RU,FalsePositive
+10004,New Admin Account Created,Persistence,T1136,0.33,101.32.107.172,WKSTN-0074,user005@corp.local,CN,BenignPositive
+10004,Ransomware File Encryption,Impact,T1486,0.51,101.32.186.42,WKSTN-0031,user026@corp.local,CN,BenignPositive
+10004,Credential Dumping Attempt,CredentialAccess,T1003,0.63,101.32.142.117,WKSTN-0031,user015@corp.local,CN,BenignPositive
+10004,C2 Beaconing Detected,CommandAndControl,T1071,0.59,101.32.35.12,WKSTN-0031,user036@corp.local,CN,BenignPositive
+10004,Suspicious Sign-in Activity,InitialAccess,T1078,0.38,101.32.186.42,WKSTN-0077,user034@corp.local,CN,BenignPositive
+10004,Token Theft via OAuth,InitialAccess,T1528,0.43,101.32.107.172,WKSTN-0071,user033@corp.local,CN,BenignPositive
+10005,DLL Side-Loading Detected,DefenseEvasion,T1574,0.69,49.36.126.191,WKSTN-0036,user016@corp.local,IN,TruePositive
+10005,Token Theft via OAuth,InitialAccess,T1528,0.87,49.36.134.192,WKSTN-0020,user016@corp.local,IN,TruePositive
+10005,Ransomware File Encryption,Impact,T1486,0.64,49.36.252.24,WKSTN-0008,user016@corp.local,IN,TruePositive
+10006,Email Rule Created for Forwarding,Collection,T1114,0.28,91.66.112.176,WKSTN-0070,user035@corp.local,DE,FalsePositive
+10006,Brute Force on Login Page,CredentialAccess,T1110,0.14,91.66.125.42,WKSTN-0004,user018@corp.local,DE,FalsePositive
+10006,Token Theft via OAuth,InitialAccess,T1528,0.01,91.66.87.137,WKSTN-0069,user030@corp.local,DE,FalsePositive
+10006,Suspicious Sign-in Activity,InitialAccess,T1078,0.16,91.66.36.156,WKSTN-0003,user028@corp.local,DE,FalsePositive
+10006,Malware Detected on Endpoint,DefenseEvasion,T1027,0.11,91.66.112.176,WKSTN-0003,user021@corp.local,DE,FalsePositive
+10007,Anomalous DNS Query Volume,Exfiltration,T1048,0.26,91.66.136.180,WKSTN-0054,user016@corp.local,DE,BenignPositive
+10007,Malicious PowerShell Execution,Execution,T1059,0.63,91.66.87.137,WKSTN-0073,user031@corp.local,DE,BenignPositive
+10007,Token Theft via OAuth,InitialAccess,T1528,0.56,91.66.138.254,WKSTN-0015,user011@corp.local,DE,BenignPositive
+10007,Suspicious Sign-in Activity,InitialAccess,T1078,0.37,91.66.36.156,WKSTN-0054,user038@corp.local,DE,BenignPositive
+10007,Password Spray Attack Detected,CredentialAccess,T1110,0.53,91.66.112.176,WKSTN-0054,user013@corp.local,DE,BenignPositive
+10007,Lateral Movement via SMB,LateralMovement,T1021,0.57,91.66.36.156,WKSTN-0077,user020@corp.local,DE,BenignPositive
+10007,Phishing Email Link Clicked,InitialAccess,T1566,0.28,91.66.136.180,WKSTN-0048,user023@corp.local,DE,BenignPositive
+10007,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.42,91.66.136.180,WKSTN-0014,user027@corp.local,DE,BenignPositive
+10008,Suspicious Scheduled Task,Persistence,T1053,0.36,49.36.24.221,WKSTN-0076,user028@corp.local,IN,BenignPositive
+10008,Lateral Movement via SMB,LateralMovement,T1021,0.55,49.36.126.191,WKSTN-0032,user018@corp.local,IN,BenignPositive
+10008,DLL Side-Loading Detected,DefenseEvasion,T1574,0.32,49.36.112.36,WKSTN-0042,user002@corp.local,IN,BenignPositive
+10008,Anomalous DNS Query Volume,Exfiltration,T1048,0.49,49.36.204.93,WKSTN-0020,user022@corp.local,IN,BenignPositive
+10009,Suspicious Scheduled Task,Persistence,T1053,0.68,177.67.234.37,WKSTN-0031,user006@corp.local,BR,TruePositive
+10009,Token Theft via OAuth,InitialAccess,T1528,1.0,49.36.112.36,WKSTN-0055,user006@corp.local,IN,TruePositive
+10009,Recon Port Scan from Internal Host,Discovery,T1046,0.87,91.66.236.98,WKSTN-0031,user006@corp.local,DE,TruePositive
+10009,Ransomware File Encryption,Impact,T1486,0.88,177.67.161.103,WKSTN-0036,user006@corp.local,BR,TruePositive
+10010,Ransomware File Encryption,Impact,T1486,0.6,177.67.28.59,WKSTN-0063,user009@corp.local,BR,TruePositive
+10010,Malware Detected on Endpoint,DefenseEvasion,T1027,0.98,177.67.108.234,WKSTN-0024,user013@corp.local,BR,TruePositive
+10010,Lateral Movement via SMB,LateralMovement,T1021,0.83,177.67.16.207,WKSTN-0074,user026@corp.local,BR,TruePositive
+10010,New Admin Account Created,Persistence,T1136,0.66,177.67.161.103,WKSTN-0038,user020@corp.local,BR,TruePositive
+10010,Suspicious Sign-in Activity,InitialAccess,T1078,0.68,177.67.137.17,WKSTN-0057,user025@corp.local,BR,TruePositive
+10010,Email Rule Created for Forwarding,Collection,T1114,0.98,177.67.108.234,WKSTN-0013,user004@corp.local,BR,TruePositive
+10010,Anomalous DNS Query Volume,Exfiltration,T1048,0.8,177.67.108.234,WKSTN-0038,user011@corp.local,BR,TruePositive
+10010,Malicious PowerShell Execution,Execution,T1059,0.56,177.67.255.102,WKSTN-0038,user013@corp.local,BR,TruePositive
+10011,Anomalous DNS Query Volume,Exfiltration,T1048,0.58,49.36.219.230,WKSTN-0010,user018@corp.local,IN,TruePositive
+10011,Email Rule Created for Forwarding,Collection,T1114,0.86,49.36.204.93,WKSTN-0039,user005@corp.local,IN,TruePositive
+10011,Credential Dumping Attempt,CredentialAccess,T1003,0.74,49.36.24.221,WKSTN-0030,user005@corp.local,IN,TruePositive
+10011,Suspicious Scheduled Task,Persistence,T1053,1.0,104.21.111.60,WKSTN-0003,user037@corp.local,US,TruePositive
+10012,DLL Side-Loading Detected,DefenseEvasion,T1574,0.94,185.107.32.99,WKSTN-0014,user012@corp.local,NL,TruePositive
+10012,Data Exfiltration to External IP,Exfiltration,T1041,0.57,185.107.216.153,WKSTN-0071,user026@corp.local,NL,TruePositive
+10012,Anomalous DNS Query Volume,Exfiltration,T1048,0.76,104.21.142.208,WKSTN-0070,user001@corp.local,US,TruePositive
+10012,Lateral Movement via SMB,LateralMovement,T1021,0.61,91.66.166.216,WKSTN-0061,user014@corp.local,DE,TruePositive
+10012,Suspicious Scheduled Task,Persistence,T1053,0.73,49.36.219.230,WKSTN-0071,user020@corp.local,IN,TruePositive
+10012,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.78,185.107.239.136,WKSTN-0038,user032@corp.local,NL,TruePositive
+10012,Token Theft via OAuth,InitialAccess,T1528,0.64,185.107.81.203,WKSTN-0061,user012@corp.local,NL,TruePositive
+10013,Anomalous DNS Query Volume,Exfiltration,T1048,0.6,177.67.108.234,WKSTN-0063,user038@corp.local,BR,BenignPositive
+10013,Suspicious Scheduled Task,Persistence,T1053,0.4,177.67.161.55,WKSTN-0070,user022@corp.local,BR,BenignPositive
+10013,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.27,177.67.137.17,WKSTN-0053,user037@corp.local,BR,BenignPositive
+10013,DLL Side-Loading Detected,DefenseEvasion,T1574,0.45,177.67.255.102,WKSTN-0020,user025@corp.local,BR,BenignPositive
+10013,Shadow Copy Deletion Detected,Impact,T1490,0.29,177.67.161.55,WKSTN-0057,user007@corp.local,BR,BenignPositive
+10013,Email Rule Created for Forwarding,Collection,T1114,0.28,177.67.161.103,WKSTN-0020,user027@corp.local,BR,BenignPositive
+10014,Malicious PowerShell Execution,Execution,T1059,0.52,101.32.107.172,WKSTN-0051,user005@corp.local,CN,BenignPositive
+10014,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.43,101.32.116.198,WKSTN-0013,user028@corp.local,CN,BenignPositive
+10014,Recon Port Scan from Internal Host,Discovery,T1046,0.37,101.32.35.12,WKSTN-0008,user003@corp.local,CN,BenignPositive
+10014,Brute Force on Login Page,CredentialAccess,T1110,0.52,101.32.148.253,WKSTN-0073,user016@corp.local,CN,BenignPositive
+10014,Email Rule Created for Forwarding,Collection,T1114,0.5,101.32.148.253,WKSTN-0049,user006@corp.local,CN,BenignPositive
+10014,Token Theft via OAuth,InitialAccess,T1528,0.51,101.32.107.172,WKSTN-0051,user010@corp.local,CN,BenignPositive
+10014,Malware Detected on Endpoint,DefenseEvasion,T1027,0.31,101.32.35.12,WKSTN-0070,user030@corp.local,CN,BenignPositive
+10014,DLL Side-Loading Detected,DefenseEvasion,T1574,0.53,101.32.107.172,WKSTN-0055,user020@corp.local,CN,BenignPositive
+10015,Brute Force on Login Page,CredentialAccess,T1110,0.01,185.107.195.153,WKSTN-0038,user019@corp.local,NL,FalsePositive
+10015,Token Theft via OAuth,InitialAccess,T1528,0.3,185.107.32.99,WKSTN-0026,user018@corp.local,NL,FalsePositive
+10015,Phishing Email Link Clicked,InitialAccess,T1566,0.27,185.107.56.40,WKSTN-0037,user039@corp.local,NL,FalsePositive
+10015,Ransomware File Encryption,Impact,T1486,0.24,185.107.216.153,WKSTN-0033,user015@corp.local,NL,FalsePositive
+10015,Shadow Copy Deletion Detected,Impact,T1490,0.11,185.107.239.136,WKSTN-0006,user007@corp.local,NL,FalsePositive
+10016,C2 Beaconing Detected,CommandAndControl,T1071,0.46,104.21.44.152,WKSTN-0047,user035@corp.local,US,BenignPositive
+10016,Malicious PowerShell Execution,Execution,T1059,0.55,104.21.13.144,WKSTN-0038,user031@corp.local,US,BenignPositive
+10016,New Admin Account Created,Persistence,T1136,0.64,104.21.81.179,WKSTN-0047,user005@corp.local,US,BenignPositive
+10016,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.26,104.21.142.208,WKSTN-0051,user036@corp.local,US,BenignPositive
+10016,Suspicious Scheduled Task,Persistence,T1053,0.48,104.21.81.179,WKSTN-0034,user024@corp.local,US,BenignPositive
+10017,Suspicious Sign-in Activity,InitialAccess,T1078,0.57,49.36.252.24,WKSTN-0061,user015@corp.local,IN,TruePositive
+10017,Recon Port Scan from Internal Host,Discovery,T1046,0.75,49.36.126.191,WKSTN-0050,user015@corp.local,IN,TruePositive
+10017,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.73,49.36.134.192,WKSTN-0079,user007@corp.local,IN,TruePositive
+10017,Ransomware File Encryption,Impact,T1486,0.93,49.36.112.36,WKSTN-0031,user015@corp.local,IN,TruePositive
+10017,Malicious PowerShell Execution,Execution,T1059,0.6,49.36.135.36,WKSTN-0061,user015@corp.local,IN,TruePositive
+10017,Email Rule Created for Forwarding,Collection,T1114,0.9,49.36.219.230,WKSTN-0007,user039@corp.local,IN,TruePositive
+10017,Suspicious Scheduled Task,Persistence,T1053,0.81,49.36.219.230,WKSTN-0027,user015@corp.local,IN,TruePositive
+10017,DLL Side-Loading Detected,DefenseEvasion,T1574,0.94,49.36.134.192,WKSTN-0061,user039@corp.local,IN,TruePositive
+10018,C2 Beaconing Detected,CommandAndControl,T1071,0.57,185.220.98.181,WKSTN-0004,user008@corp.local,RU,TruePositive
+10018,Suspicious Sign-in Activity,InitialAccess,T1078,0.75,185.220.185.148,WKSTN-0004,user008@corp.local,RU,TruePositive
+10018,Malware Detected on Endpoint,DefenseEvasion,T1027,0.57,185.220.98.181,WKSTN-0079,user008@corp.local,RU,TruePositive
+10019,Data Exfiltration to External IP,Exfiltration,T1041,0.28,185.107.56.40,WKSTN-0019,user006@corp.local,NL,BenignPositive
+10019,Suspicious Sign-in Activity,InitialAccess,T1078,0.4,185.107.239.136,WKSTN-0042,user038@corp.local,NL,BenignPositive
+10019,Password Spray Attack Detected,CredentialAccess,T1110,0.57,185.107.32.99,WKSTN-0013,user033@corp.local,NL,BenignPositive
+10019,Token Theft via OAuth,InitialAccess,T1528,0.42,185.107.239.136,WKSTN-0030,user014@corp.local,NL,BenignPositive
+10019,Brute Force on Login Page,CredentialAccess,T1110,0.42,185.107.32.99,WKSTN-0041,user027@corp.local,NL,BenignPositive
+10019,Credential Dumping Attempt,CredentialAccess,T1003,0.28,185.107.216.153,WKSTN-0061,user010@corp.local,NL,BenignPositive
+10019,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.55,185.107.56.40,WKSTN-0039,user028@corp.local,NL,BenignPositive
+10019,Recon Port Scan from Internal Host,Discovery,T1046,0.47,185.107.195.153,WKSTN-0072,user004@corp.local,NL,BenignPositive
+10020,Suspicious Scheduled Task,Persistence,T1053,0.04,104.21.44.152,WKSTN-0046,user031@corp.local,US,FalsePositive
+10020,Password Spray Attack Detected,CredentialAccess,T1110,0.08,104.21.229.151,WKSTN-0074,user008@corp.local,US,FalsePositive
+10020,New Admin Account Created,Persistence,T1136,0.1,104.21.47.98,WKSTN-0046,user018@corp.local,US,FalsePositive
+10020,Recon Port Scan from Internal Host,Discovery,T1046,0.3,104.21.214.57,WKSTN-0046,user023@corp.local,US,FalsePositive
+10020,Malware Detected on Endpoint,DefenseEvasion,T1027,0.03,104.21.114.36,WKSTN-0004,user010@corp.local,US,FalsePositive
+10020,Email Rule Created for Forwarding,Collection,T1114,0.13,104.21.142.208,WKSTN-0021,user027@corp.local,US,FalsePositive
+10020,DLL Side-Loading Detected,DefenseEvasion,T1574,0.02,104.21.172.27,WKSTN-0046,user039@corp.local,US,FalsePositive
+10021,Suspicious Scheduled Task,Persistence,T1053,0.68,185.107.81.203,WKSTN-0015,user008@corp.local,NL,TruePositive
+10021,Token Theft via OAuth,InitialAccess,T1528,0.99,185.107.195.153,WKSTN-0057,user003@corp.local,NL,TruePositive
+10021,Data Exfiltration to External IP,Exfiltration,T1041,0.61,185.107.81.203,WKSTN-0057,user018@corp.local,NL,TruePositive
+10022,C2 Beaconing Detected,CommandAndControl,T1071,0.56,101.32.116.198,WKSTN-0056,user028@corp.local,CN,TruePositive
+10022,Brute Force on Login Page,CredentialAccess,T1110,0.6,101.32.107.172,WKSTN-0038,user028@corp.local,CN,TruePositive
+10022,Recon Port Scan from Internal Host,Discovery,T1046,0.93,49.36.24.221,WKSTN-0023,user024@corp.local,IN,TruePositive
+10022,Ransomware File Encryption,Impact,T1486,0.9,104.21.142.208,WKSTN-0023,user022@corp.local,US,TruePositive
+10023,Malware Detected on Endpoint,DefenseEvasion,T1027,0.62,177.67.161.103,WKSTN-0045,user013@corp.local,BR,TruePositive
+10023,C2 Beaconing Detected,CommandAndControl,T1071,0.76,177.67.16.207,WKSTN-0064,user013@corp.local,BR,TruePositive
+10024,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.76,185.107.216.153,WKSTN-0040,user023@corp.local,NL,TruePositive
+10024,C2 Beaconing Detected,CommandAndControl,T1071,0.83,185.107.216.153,WKSTN-0012,user005@corp.local,NL,TruePositive
+10024,Data Exfiltration to External IP,Exfiltration,T1041,0.84,185.107.32.99,WKSTN-0074,user003@corp.local,NL,TruePositive
+10024,Malicious PowerShell Execution,Execution,T1059,0.99,185.107.32.99,WKSTN-0044,user004@corp.local,NL,TruePositive
+10024,Token Theft via OAuth,InitialAccess,T1528,0.75,185.107.239.136,WKSTN-0042,user037@corp.local,NL,TruePositive
+10024,Ransomware File Encryption,Impact,T1486,0.73,185.107.216.153,WKSTN-0042,user037@corp.local,NL,TruePositive
+10025,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.31,49.36.204.93,WKSTN-0078,user017@corp.local,IN,FalsePositive
+10025,Malicious PowerShell Execution,Execution,T1059,0.05,49.36.134.192,WKSTN-0051,user023@corp.local,IN,FalsePositive
+10025,Shadow Copy Deletion Detected,Impact,T1490,0.28,49.36.204.93,WKSTN-0043,user036@corp.local,IN,FalsePositive
+10025,Phishing Email Link Clicked,InitialAccess,T1566,0.11,49.36.252.24,WKSTN-0047,user033@corp.local,IN,FalsePositive
+10026,Ransomware File Encryption,Impact,T1486,0.01,101.32.116.198,WKSTN-0068,user033@corp.local,CN,FalsePositive
+10026,C2 Beaconing Detected,CommandAndControl,T1071,0.06,101.32.148.253,WKSTN-0021,user039@corp.local,CN,FalsePositive
+10026,Email Rule Created for Forwarding,Collection,T1114,0.34,101.32.186.42,WKSTN-0031,user003@corp.local,CN,FalsePositive
+10027,Recon Port Scan from Internal Host,Discovery,T1046,0.18,101.32.186.42,WKSTN-0065,user019@corp.local,CN,FalsePositive
+10027,Ransomware File Encryption,Impact,T1486,0.22,101.32.107.172,WKSTN-0007,user009@corp.local,CN,FalsePositive
+10027,New Admin Account Created,Persistence,T1136,0.3,101.32.189.91,WKSTN-0067,user007@corp.local,CN,FalsePositive
+10027,Token Theft via OAuth,InitialAccess,T1528,0.05,101.32.148.253,WKSTN-0066,user018@corp.local,CN,FalsePositive
+10027,Credential Dumping Attempt,CredentialAccess,T1003,0.15,101.32.40.219,WKSTN-0004,user029@corp.local,CN,FalsePositive
+10027,Lateral Movement via SMB,LateralMovement,T1021,0.08,101.32.40.219,WKSTN-0048,user025@corp.local,CN,FalsePositive
+10028,C2 Beaconing Detected,CommandAndControl,T1071,0.26,104.21.216.88,WKSTN-0011,user029@corp.local,US,BenignPositive
+10028,Password Spray Attack Detected,CredentialAccess,T1110,0.56,104.21.110.246,WKSTN-0015,user039@corp.local,US,BenignPositive
+10028,New Admin Account Created,Persistence,T1136,0.51,104.21.52.174,WKSTN-0019,user004@corp.local,US,BenignPositive
+10028,Token Theft via OAuth,InitialAccess,T1528,0.49,104.21.114.36,WKSTN-0064,user008@corp.local,US,BenignPositive
+10029,Suspicious Scheduled Task,Persistence,T1053,0.79,49.36.219.230,WKSTN-0011,user012@corp.local,IN,TruePositive
+10029,Suspicious Sign-in Activity,InitialAccess,T1078,0.99,49.36.135.36,WKSTN-0050,user010@corp.local,IN,TruePositive
+10030,Phishing Email Link Clicked,InitialAccess,T1566,0.99,49.36.112.36,WKSTN-0060,user012@corp.local,IN,TruePositive
+10030,Email Rule Created for Forwarding,Collection,T1114,0.64,49.36.126.191,WKSTN-0031,user030@corp.local,IN,TruePositive
+10030,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.76,49.36.112.36,WKSTN-0070,user033@corp.local,IN,TruePositive
+10030,C2 Beaconing Detected,CommandAndControl,T1071,0.95,104.21.214.57,WKSTN-0056,user023@corp.local,US,TruePositive
+10031,Token Theft via OAuth,InitialAccess,T1528,0.7,91.66.87.137,WKSTN-0064,user021@corp.local,DE,TruePositive
+10031,Malware Detected on Endpoint,DefenseEvasion,T1027,0.75,91.66.166.216,WKSTN-0064,user028@corp.local,DE,TruePositive
+10031,DLL Side-Loading Detected,DefenseEvasion,T1574,0.99,91.66.138.254,WKSTN-0064,user028@corp.local,DE,TruePositive
+10031,Anomalous DNS Query Volume,Exfiltration,T1048,0.98,91.66.112.176,WKSTN-0021,user012@corp.local,DE,TruePositive
+10031,Malicious PowerShell Execution,Execution,T1059,0.84,91.66.136.180,WKSTN-0064,user012@corp.local,DE,TruePositive
+10031,Email Rule Created for Forwarding,Collection,T1114,0.75,91.66.136.180,WKSTN-0048,user029@corp.local,DE,TruePositive
+10031,Credential Dumping Attempt,CredentialAccess,T1003,0.98,91.66.138.254,WKSTN-0032,user012@corp.local,DE,TruePositive
+10032,DLL Side-Loading Detected,DefenseEvasion,T1574,0.35,49.36.204.93,WKSTN-0028,user017@corp.local,IN,FalsePositive
+10032,Brute Force on Login Page,CredentialAccess,T1110,0.03,49.36.219.230,WKSTN-0064,user008@corp.local,IN,FalsePositive
+10033,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.28,49.36.204.93,WKSTN-0023,user011@corp.local,IN,FalsePositive
+10033,Malware Detected on Endpoint,DefenseEvasion,T1027,0.28,49.36.126.191,WKSTN-0031,user013@corp.local,IN,FalsePositive
+10033,Malicious PowerShell Execution,Execution,T1059,0.05,49.36.112.36,WKSTN-0071,user030@corp.local,IN,FalsePositive
+10034,Suspicious Scheduled Task,Persistence,T1053,0.75,104.21.114.36,WKSTN-0010,user031@corp.local,US,TruePositive
+10034,Shadow Copy Deletion Detected,Impact,T1490,0.92,49.36.134.192,WKSTN-0008,user009@corp.local,IN,TruePositive
+10035,DLL Side-Loading Detected,DefenseEvasion,T1574,0.84,185.220.135.207,WKSTN-0045,user035@corp.local,RU,TruePositive
+10035,New Admin Account Created,Persistence,T1136,0.94,49.36.112.36,WKSTN-0045,user037@corp.local,IN,TruePositive
+10035,Malicious PowerShell Execution,Execution,T1059,0.81,185.220.98.181,WKSTN-0045,user015@corp.local,RU,TruePositive
+10035,Anomalous DNS Query Volume,Exfiltration,T1048,0.66,185.220.185.148,WKSTN-0062,user015@corp.local,RU,TruePositive
+10035,Credential Dumping Attempt,CredentialAccess,T1003,0.64,104.21.140.63,WKSTN-0060,user015@corp.local,US,TruePositive
+10035,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.89,185.220.63.250,WKSTN-0017,user023@corp.local,RU,TruePositive
+10036,Ransomware File Encryption,Impact,T1486,0.42,177.67.28.59,WKSTN-0079,user019@corp.local,BR,BenignPositive
+10036,Data Exfiltration to External IP,Exfiltration,T1041,0.56,177.67.161.55,WKSTN-0025,user037@corp.local,BR,BenignPositive
+10036,Phishing Email Link Clicked,InitialAccess,T1566,0.63,177.67.234.37,WKSTN-0012,user020@corp.local,BR,BenignPositive
+10036,Anomalous DNS Query Volume,Exfiltration,T1048,0.27,177.67.137.17,WKSTN-0007,user014@corp.local,BR,BenignPositive
+10036,Email Rule Created for Forwarding,Collection,T1114,0.29,177.67.108.234,WKSTN-0041,user035@corp.local,BR,BenignPositive
+10036,Recon Port Scan from Internal Host,Discovery,T1046,0.27,177.67.161.55,WKSTN-0052,user026@corp.local,BR,BenignPositive
+10037,Data Exfiltration to External IP,Exfiltration,T1041,0.82,185.220.63.250,WKSTN-0026,user024@corp.local,RU,TruePositive
+10037,Recon Port Scan from Internal Host,Discovery,T1046,0.78,185.220.49.92,WKSTN-0061,user025@corp.local,RU,TruePositive
+10037,Anomalous DNS Query Volume,Exfiltration,T1048,0.62,185.220.185.148,WKSTN-0041,user025@corp.local,RU,TruePositive
+10037,Phishing Email Link Clicked,InitialAccess,T1566,0.68,185.220.63.250,WKSTN-0073,user033@corp.local,RU,TruePositive
+10037,C2 Beaconing Detected,CommandAndControl,T1071,0.82,185.220.63.250,WKSTN-0004,user027@corp.local,RU,TruePositive
+10037,Password Spray Attack Detected,CredentialAccess,T1110,0.83,185.220.22.187,WKSTN-0068,user038@corp.local,RU,TruePositive
+10038,Ransomware File Encryption,Impact,T1486,0.45,185.107.81.203,WKSTN-0053,user027@corp.local,NL,BenignPositive
+10038,Password Spray Attack Detected,CredentialAccess,T1110,0.33,185.107.239.136,WKSTN-0067,user004@corp.local,NL,BenignPositive
+10038,Phishing Email Link Clicked,InitialAccess,T1566,0.43,185.107.195.153,WKSTN-0023,user025@corp.local,NL,BenignPositive
+10038,Credential Dumping Attempt,CredentialAccess,T1003,0.49,185.107.195.153,WKSTN-0034,user023@corp.local,NL,BenignPositive
+10038,Suspicious Sign-in Activity,InitialAccess,T1078,0.63,185.107.216.153,WKSTN-0019,user036@corp.local,NL,BenignPositive
+10038,Shadow Copy Deletion Detected,Impact,T1490,0.38,185.107.239.136,WKSTN-0063,user014@corp.local,NL,BenignPositive
+10039,Phishing Email Link Clicked,InitialAccess,T1566,0.33,177.67.161.103,WKSTN-0037,user019@corp.local,BR,FalsePositive
+10039,Email Rule Created for Forwarding,Collection,T1114,0.07,177.67.234.37,WKSTN-0028,user017@corp.local,BR,FalsePositive
+10039,Recon Port Scan from Internal Host,Discovery,T1046,0.26,177.67.108.234,WKSTN-0037,user009@corp.local,BR,FalsePositive
+10039,Brute Force on Login Page,CredentialAccess,T1110,0.08,177.67.28.59,WKSTN-0037,user034@corp.local,BR,FalsePositive
+10040,Phishing Email Link Clicked,InitialAccess,T1566,0.17,91.66.87.137,WKSTN-0061,user027@corp.local,DE,FalsePositive
+10040,C2 Beaconing Detected,CommandAndControl,T1071,0.23,91.66.138.254,WKSTN-0012,user019@corp.local,DE,FalsePositive
+10041,Suspicious Scheduled Task,Persistence,T1053,0.94,177.67.234.37,WKSTN-0038,user003@corp.local,BR,TruePositive
+10041,Lateral Movement via SMB,LateralMovement,T1021,1.0,177.67.16.207,WKSTN-0023,user022@corp.local,BR,TruePositive
+10041,Password Spray Attack Detected,CredentialAccess,T1110,0.91,177.67.161.103,WKSTN-0023,user030@corp.local,BR,TruePositive
+10042,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.63,185.220.193.21,WKSTN-0013,user006@corp.local,RU,TruePositive
+10042,New Admin Account Created,Persistence,T1136,0.66,185.220.63.250,WKSTN-0002,user001@corp.local,RU,TruePositive
+10042,Credential Dumping Attempt,CredentialAccess,T1003,0.67,185.220.63.250,WKSTN-0002,user012@corp.local,RU,TruePositive
+10042,Lateral Movement via SMB,LateralMovement,T1021,0.86,185.220.49.92,WKSTN-0052,user030@corp.local,RU,TruePositive
+10043,New Admin Account Created,Persistence,T1136,0.57,185.107.32.99,WKSTN-0069,user036@corp.local,NL,BenignPositive
+10043,Malware Detected on Endpoint,DefenseEvasion,T1027,0.46,185.107.81.203,WKSTN-0011,user039@corp.local,NL,BenignPositive
+10043,Ransomware File Encryption,Impact,T1486,0.58,185.107.56.40,WKSTN-0016,user037@corp.local,NL,BenignPositive
+10043,Recon Port Scan from Internal Host,Discovery,T1046,0.38,185.107.195.153,WKSTN-0016,user035@corp.local,NL,BenignPositive
+10043,C2 Beaconing Detected,CommandAndControl,T1071,0.29,185.107.56.40,WKSTN-0063,user014@corp.local,NL,BenignPositive
+10043,DLL Side-Loading Detected,DefenseEvasion,T1574,0.42,185.107.56.40,WKSTN-0016,user030@corp.local,NL,BenignPositive
+10043,Malicious PowerShell Execution,Execution,T1059,0.54,185.107.195.153,WKSTN-0040,user030@corp.local,NL,BenignPositive
+10044,Email Rule Created for Forwarding,Collection,T1114,0.35,101.32.189.91,WKSTN-0009,user004@corp.local,CN,FalsePositive
+10044,Malicious PowerShell Execution,Execution,T1059,0.05,101.32.119.222,WKSTN-0028,user027@corp.local,CN,FalsePositive
+10044,Password Spray Attack Detected,CredentialAccess,T1110,0.13,101.32.51.98,WKSTN-0049,user025@corp.local,CN,FalsePositive
+10044,Suspicious Scheduled Task,Persistence,T1053,0.19,101.32.51.98,WKSTN-0028,user008@corp.local,CN,FalsePositive
+10044,Malware Detected on Endpoint,DefenseEvasion,T1027,0.16,101.32.40.219,WKSTN-0039,user001@corp.local,CN,FalsePositive
+10045,Data Exfiltration to External IP,Exfiltration,T1041,0.66,177.67.28.59,WKSTN-0003,user027@corp.local,BR,TruePositive
+10045,Malware Detected on Endpoint,DefenseEvasion,T1027,0.66,177.67.28.59,WKSTN-0007,user015@corp.local,BR,TruePositive
+10045,C2 Beaconing Detected,CommandAndControl,T1071,0.94,177.67.234.37,WKSTN-0032,user015@corp.local,BR,TruePositive
+10045,Anomalous DNS Query Volume,Exfiltration,T1048,0.69,177.67.108.234,WKSTN-0074,user015@corp.local,BR,TruePositive
+10045,Credential Dumping Attempt,CredentialAccess,T1003,0.69,177.67.108.234,WKSTN-0032,user034@corp.local,BR,TruePositive
+10045,Shadow Copy Deletion Detected,Impact,T1490,0.99,177.67.161.103,WKSTN-0007,user028@corp.local,BR,TruePositive
+10045,Email Rule Created for Forwarding,Collection,T1114,0.72,177.67.161.55,WKSTN-0032,user027@corp.local,BR,TruePositive
+10046,Data Exfiltration to External IP,Exfiltration,T1041,0.93,177.67.108.234,WKSTN-0058,user020@corp.local,BR,TruePositive
+10046,Password Spray Attack Detected,CredentialAccess,T1110,0.82,177.67.137.17,WKSTN-0078,user020@corp.local,BR,TruePositive
+10046,Recon Port Scan from Internal Host,Discovery,T1046,0.65,177.67.137.17,WKSTN-0072,user038@corp.local,BR,TruePositive
+10046,Suspicious Scheduled Task,Persistence,T1053,0.64,177.67.108.234,WKSTN-0019,user001@corp.local,BR,TruePositive
+10046,DLL Side-Loading Detected,DefenseEvasion,T1574,0.96,177.67.234.37,WKSTN-0051,user039@corp.local,BR,TruePositive
+10046,Anomalous DNS Query Volume,Exfiltration,T1048,0.69,177.67.108.234,WKSTN-0046,user020@corp.local,BR,TruePositive
+10046,Shadow Copy Deletion Detected,Impact,T1490,0.89,177.67.234.37,WKSTN-0061,user020@corp.local,BR,TruePositive
+10046,Malicious PowerShell Execution,Execution,T1059,0.94,177.67.161.55,WKSTN-0019,user020@corp.local,BR,TruePositive
+10047,Recon Port Scan from Internal Host,Discovery,T1046,0.35,185.220.98.181,WKSTN-0044,user016@corp.local,RU,BenignPositive
+10047,Email Rule Created for Forwarding,Collection,T1114,0.57,185.220.150.213,WKSTN-0034,user030@corp.local,RU,BenignPositive
+10047,Suspicious Scheduled Task,Persistence,T1053,0.61,185.220.185.148,WKSTN-0034,user032@corp.local,RU,BenignPositive
+10047,New Admin Account Created,Persistence,T1136,0.63,185.220.185.148,WKSTN-0010,user003@corp.local,RU,BenignPositive
+10047,C2 Beaconing Detected,CommandAndControl,T1071,0.5,185.220.49.92,WKSTN-0034,user027@corp.local,RU,BenignPositive
+10047,Phishing Email Link Clicked,InitialAccess,T1566,0.27,185.220.49.92,WKSTN-0048,user014@corp.local,RU,BenignPositive
+10047,Lateral Movement via SMB,LateralMovement,T1021,0.47,185.220.150.213,WKSTN-0034,user002@corp.local,RU,BenignPositive
+10048,Recon Port Scan from Internal Host,Discovery,T1046,0.03,104.21.3.195,WKSTN-0036,user012@corp.local,US,FalsePositive
+10048,New Admin Account Created,Persistence,T1136,0.12,104.21.15.24,WKSTN-0036,user034@corp.local,US,FalsePositive
+10049,Brute Force on Login Page,CredentialAccess,T1110,0.17,91.66.36.156,WKSTN-0071,user026@corp.local,DE,FalsePositive
+10049,Data Exfiltration to External IP,Exfiltration,T1041,0.23,91.66.87.137,WKSTN-0056,user006@corp.local,DE,FalsePositive
+10049,Ransomware File Encryption,Impact,T1486,0.07,91.66.36.156,WKSTN-0030,user034@corp.local,DE,FalsePositive
+10049,Recon Port Scan from Internal Host,Discovery,T1046,0.03,91.66.166.216,WKSTN-0048,user018@corp.local,DE,FalsePositive
+10049,New Admin Account Created,Persistence,T1136,0.01,91.66.136.180,WKSTN-0041,user012@corp.local,DE,FalsePositive
+10049,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.06,91.66.87.137,WKSTN-0039,user026@corp.local,DE,FalsePositive
+10049,Suspicious Scheduled Task,Persistence,T1053,0.28,91.66.112.176,WKSTN-0018,user035@corp.local,DE,FalsePositive
+10049,Password Spray Attack Detected,CredentialAccess,T1110,0.08,91.66.138.254,WKSTN-0048,user004@corp.local,DE,FalsePositive
+10050,Shadow Copy Deletion Detected,Impact,T1490,0.45,101.32.35.12,WKSTN-0058,user018@corp.local,CN,BenignPositive
+10050,Brute Force on Login Page,CredentialAccess,T1110,0.48,101.32.142.117,WKSTN-0079,user028@corp.local,CN,BenignPositive
+10051,Malicious PowerShell Execution,Execution,T1059,0.25,104.21.142.208,WKSTN-0012,user021@corp.local,US,BenignPositive
+10051,Shadow Copy Deletion Detected,Impact,T1490,0.28,104.21.229.151,WKSTN-0032,user018@corp.local,US,BenignPositive
+10051,Anomalous DNS Query Volume,Exfiltration,T1048,0.26,104.21.110.246,WKSTN-0014,user036@corp.local,US,BenignPositive
+10051,C2 Beaconing Detected,CommandAndControl,T1071,0.6,104.21.114.36,WKSTN-0042,user039@corp.local,US,BenignPositive
+10051,Brute Force on Login Page,CredentialAccess,T1110,0.61,104.21.3.195,WKSTN-0072,user025@corp.local,US,BenignPositive
+10052,Brute Force on Login Page,CredentialAccess,T1110,0.32,177.67.108.234,WKSTN-0022,user032@corp.local,BR,BenignPositive
+10052,Lateral Movement via SMB,LateralMovement,T1021,0.35,177.67.108.234,WKSTN-0047,user031@corp.local,BR,BenignPositive
+10052,C2 Beaconing Detected,CommandAndControl,T1071,0.37,177.67.137.17,WKSTN-0022,user030@corp.local,BR,BenignPositive
+10053,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.68,101.32.186.42,WKSTN-0041,user022@corp.local,CN,TruePositive
+10053,Suspicious Scheduled Task,Persistence,T1053,0.71,101.32.107.172,WKSTN-0051,user021@corp.local,CN,TruePositive
+10053,C2 Beaconing Detected,CommandAndControl,T1071,0.56,101.32.107.172,WKSTN-0071,user012@corp.local,CN,TruePositive
+10053,New Admin Account Created,Persistence,T1136,0.86,101.32.40.219,WKSTN-0057,user022@corp.local,CN,TruePositive
+10053,Shadow Copy Deletion Detected,Impact,T1490,0.62,101.32.148.253,WKSTN-0057,user016@corp.local,CN,TruePositive
+10054,Data Exfiltration to External IP,Exfiltration,T1041,0.29,185.107.216.153,WKSTN-0011,user035@corp.local,NL,BenignPositive
+10054,Token Theft via OAuth,InitialAccess,T1528,0.64,185.107.81.203,WKSTN-0052,user003@corp.local,NL,BenignPositive
+10054,Brute Force on Login Page,CredentialAccess,T1110,0.34,185.107.56.40,WKSTN-0010,user001@corp.local,NL,BenignPositive
+10054,DLL Side-Loading Detected,DefenseEvasion,T1574,0.53,185.107.32.99,WKSTN-0076,user024@corp.local,NL,BenignPositive
+10054,Suspicious Scheduled Task,Persistence,T1053,0.42,185.107.56.40,WKSTN-0010,user031@corp.local,NL,BenignPositive
+10055,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.87,104.21.142.40,WKSTN-0057,user023@corp.local,US,TruePositive
+10055,Data Exfiltration to External IP,Exfiltration,T1041,0.56,104.21.114.36,WKSTN-0015,user023@corp.local,US,TruePositive
+10056,Ransomware File Encryption,Impact,T1486,0.14,49.36.252.24,WKSTN-0022,user030@corp.local,IN,FalsePositive
+10056,DLL Side-Loading Detected,DefenseEvasion,T1574,0.21,49.36.252.24,WKSTN-0022,user026@corp.local,IN,FalsePositive
+10056,Lateral Movement via SMB,LateralMovement,T1021,0.08,49.36.252.24,WKSTN-0022,user025@corp.local,IN,FalsePositive
+10056,Recon Port Scan from Internal Host,Discovery,T1046,0.11,49.36.126.191,WKSTN-0022,user035@corp.local,IN,FalsePositive
+10057,Shadow Copy Deletion Detected,Impact,T1490,0.96,104.21.47.98,WKSTN-0039,user034@corp.local,US,TruePositive
+10057,Brute Force on Login Page,CredentialAccess,T1110,0.72,104.21.214.57,WKSTN-0024,user034@corp.local,US,TruePositive
+10057,Email Rule Created for Forwarding,Collection,T1114,0.84,49.36.134.192,WKSTN-0041,user028@corp.local,IN,TruePositive
+10057,Phishing Email Link Clicked,InitialAccess,T1566,0.93,104.21.216.88,WKSTN-0041,user034@corp.local,US,TruePositive
+10057,Malware Detected on Endpoint,DefenseEvasion,T1027,0.72,104.21.57.7,WKSTN-0041,user034@corp.local,US,TruePositive
+10058,Data Exfiltration to External IP,Exfiltration,T1041,0.68,177.67.108.234,WKSTN-0054,user032@corp.local,BR,TruePositive
+10058,Token Theft via OAuth,InitialAccess,T1528,0.9,177.67.234.37,WKSTN-0035,user008@corp.local,BR,TruePositive
+10058,Lateral Movement via SMB,LateralMovement,T1021,0.6,177.67.28.59,WKSTN-0055,user029@corp.local,BR,TruePositive
+10058,Malicious PowerShell Execution,Execution,T1059,0.94,177.67.108.234,WKSTN-0045,user003@corp.local,BR,TruePositive
+10058,Suspicious Sign-in Activity,InitialAccess,T1078,0.94,177.67.137.17,WKSTN-0045,user032@corp.local,BR,TruePositive
+10058,Brute Force on Login Page,CredentialAccess,T1110,0.71,177.67.161.103,WKSTN-0073,user014@corp.local,BR,TruePositive
+10059,Email Rule Created for Forwarding,Collection,T1114,0.66,177.67.28.59,WKSTN-0017,user009@corp.local,BR,TruePositive
+10059,Anomalous DNS Query Volume,Exfiltration,T1048,0.83,177.67.137.17,WKSTN-0074,user026@corp.local,BR,TruePositive
+10059,DLL Side-Loading Detected,DefenseEvasion,T1574,0.73,177.67.255.102,WKSTN-0012,user019@corp.local,BR,TruePositive
+10059,Phishing Email Link Clicked,InitialAccess,T1566,0.55,177.67.161.55,WKSTN-0075,user019@corp.local,BR,TruePositive
+10060,Malicious PowerShell Execution,Execution,T1059,0.93,185.107.216.153,WKSTN-0073,user030@corp.local,NL,TruePositive
+10060,Recon Port Scan from Internal Host,Discovery,T1046,0.9,185.107.239.136,WKSTN-0046,user003@corp.local,NL,TruePositive
+10060,Brute Force on Login Page,CredentialAccess,T1110,1.0,185.107.56.40,WKSTN-0001,user011@corp.local,NL,TruePositive
+10060,Credential Dumping Attempt,CredentialAccess,T1003,0.97,185.107.239.136,WKSTN-0046,user020@corp.local,NL,TruePositive
+10060,Suspicious Scheduled Task,Persistence,T1053,0.85,185.107.239.136,WKSTN-0046,user030@corp.local,NL,TruePositive
+10060,Token Theft via OAuth,InitialAccess,T1528,0.74,185.107.56.40,WKSTN-0030,user030@corp.local,NL,TruePositive
+10060,Phishing Email Link Clicked,InitialAccess,T1566,0.82,185.107.56.40,WKSTN-0046,user030@corp.local,NL,TruePositive
+10060,Ransomware File Encryption,Impact,T1486,0.99,185.107.56.40,WKSTN-0016,user030@corp.local,NL,TruePositive
+10061,Malicious PowerShell Execution,Execution,T1059,0.56,49.36.112.36,WKSTN-0062,user020@corp.local,IN,BenignPositive
+10061,Ransomware File Encryption,Impact,T1486,0.49,49.36.134.192,WKSTN-0002,user005@corp.local,IN,BenignPositive
+10061,Brute Force on Login Page,CredentialAccess,T1110,0.62,49.36.112.36,WKSTN-0020,user014@corp.local,IN,BenignPositive
+10061,Shadow Copy Deletion Detected,Impact,T1490,0.55,49.36.219.230,WKSTN-0018,user006@corp.local,IN,BenignPositive
+10061,Phishing Email Link Clicked,InitialAccess,T1566,0.35,49.36.112.36,WKSTN-0018,user028@corp.local,IN,BenignPositive
+10062,Shadow Copy Deletion Detected,Impact,T1490,0.45,104.21.142.208,WKSTN-0031,user019@corp.local,US,BenignPositive
+10062,New Admin Account Created,Persistence,T1136,0.61,104.21.216.88,WKSTN-0071,user039@corp.local,US,BenignPositive
+10062,Suspicious Sign-in Activity,InitialAccess,T1078,0.42,104.21.214.57,WKSTN-0073,user009@corp.local,US,BenignPositive
+10062,Email Rule Created for Forwarding,Collection,T1114,0.28,104.21.216.88,WKSTN-0071,user005@corp.local,US,BenignPositive
+10062,Credential Dumping Attempt,CredentialAccess,T1003,0.45,104.21.140.63,WKSTN-0051,user004@corp.local,US,BenignPositive
+10062,Anomalous DNS Query Volume,Exfiltration,T1048,0.46,104.21.3.195,WKSTN-0071,user026@corp.local,US,BenignPositive
+10062,DLL Side-Loading Detected,DefenseEvasion,T1574,0.62,104.21.13.144,WKSTN-0066,user006@corp.local,US,BenignPositive
+10063,Suspicious Scheduled Task,Persistence,T1053,0.87,185.220.235.138,WKSTN-0040,user012@corp.local,RU,TruePositive
+10063,Ransomware File Encryption,Impact,T1486,0.9,185.220.135.207,WKSTN-0067,user005@corp.local,RU,TruePositive
+10063,Password Spray Attack Detected,CredentialAccess,T1110,0.88,185.220.135.207,WKSTN-0035,user005@corp.local,RU,TruePositive
+10063,Email Rule Created for Forwarding,Collection,T1114,0.87,185.220.193.21,WKSTN-0040,user005@corp.local,RU,TruePositive
+10063,Malicious PowerShell Execution,Execution,T1059,0.63,185.220.150.213,WKSTN-0073,user004@corp.local,RU,TruePositive
+10063,Data Exfiltration to External IP,Exfiltration,T1041,0.78,185.220.98.181,WKSTN-0040,user008@corp.local,RU,TruePositive
+10063,Credential Dumping Attempt,CredentialAccess,T1003,0.63,185.220.49.92,WKSTN-0020,user005@corp.local,RU,TruePositive
+10063,Recon Port Scan from Internal Host,Discovery,T1046,0.96,185.220.193.21,WKSTN-0040,user005@corp.local,RU,TruePositive
+10064,Malware Detected on Endpoint,DefenseEvasion,T1027,0.6,101.32.189.91,WKSTN-0009,user003@corp.local,CN,BenignPositive
+10064,Phishing Email Link Clicked,InitialAccess,T1566,0.43,101.32.119.222,WKSTN-0074,user021@corp.local,CN,BenignPositive
+10064,DLL Side-Loading Detected,DefenseEvasion,T1574,0.44,101.32.119.222,WKSTN-0032,user037@corp.local,CN,BenignPositive
+10064,Password Spray Attack Detected,CredentialAccess,T1110,0.31,101.32.40.219,WKSTN-0032,user035@corp.local,CN,BenignPositive
+10065,Suspicious Sign-in Activity,InitialAccess,T1078,1.0,104.21.3.195,WKSTN-0043,user001@corp.local,US,TruePositive
+10065,Brute Force on Login Page,CredentialAccess,T1110,0.99,101.32.189.91,WKSTN-0059,user001@corp.local,CN,TruePositive
+10065,New Admin Account Created,Persistence,T1136,0.85,101.32.142.117,WKSTN-0056,user001@corp.local,CN,TruePositive
+10065,Phishing Email Link Clicked,InitialAccess,T1566,0.66,91.66.112.176,WKSTN-0035,user021@corp.local,DE,TruePositive
+10065,Credential Dumping Attempt,CredentialAccess,T1003,0.71,101.32.186.42,WKSTN-0069,user001@corp.local,CN,TruePositive
+10066,Lateral Movement via SMB,LateralMovement,T1021,1.0,185.220.193.21,WKSTN-0012,user020@corp.local,RU,TruePositive
+10066,New Admin Account Created,Persistence,T1136,0.76,185.220.150.213,WKSTN-0012,user036@corp.local,RU,TruePositive
+10066,Password Spray Attack Detected,CredentialAccess,T1110,0.61,185.220.176.155,WKSTN-0029,user008@corp.local,RU,TruePositive
+10066,Credential Dumping Attempt,CredentialAccess,T1003,0.96,185.220.63.250,WKSTN-0034,user006@corp.local,RU,TruePositive
+10066,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.59,185.220.176.155,WKSTN-0017,user008@corp.local,RU,TruePositive
+10066,Malicious PowerShell Execution,Execution,T1059,0.97,185.220.176.155,WKSTN-0022,user008@corp.local,RU,TruePositive
+10066,Recon Port Scan from Internal Host,Discovery,T1046,0.71,185.220.150.213,WKSTN-0023,user008@corp.local,RU,TruePositive
+10066,Malware Detected on Endpoint,DefenseEvasion,T1027,0.83,185.220.235.138,WKSTN-0012,user008@corp.local,RU,TruePositive
+10067,Password Spray Attack Detected,CredentialAccess,T1110,0.9,185.220.22.187,WKSTN-0049,user035@corp.local,RU,TruePositive
+10067,Malicious PowerShell Execution,Execution,T1059,0.69,185.220.185.148,WKSTN-0065,user023@corp.local,RU,TruePositive
+10067,Anomalous DNS Query Volume,Exfiltration,T1048,0.95,185.220.49.92,WKSTN-0062,user036@corp.local,RU,TruePositive
+10067,Brute Force on Login Page,CredentialAccess,T1110,1.0,185.220.49.92,WKSTN-0075,user031@corp.local,RU,TruePositive
+10067,C2 Beaconing Detected,CommandAndControl,T1071,0.89,185.220.22.187,WKSTN-0008,user018@corp.local,RU,TruePositive
+10067,Credential Dumping Attempt,CredentialAccess,T1003,0.63,185.220.193.21,WKSTN-0023,user036@corp.local,RU,TruePositive
+10068,Malware Detected on Endpoint,DefenseEvasion,T1027,0.82,101.32.186.42,WKSTN-0004,user038@corp.local,CN,TruePositive
+10068,Email Rule Created for Forwarding,Collection,T1114,0.91,101.32.186.42,WKSTN-0026,user038@corp.local,CN,TruePositive
+10068,C2 Beaconing Detected,CommandAndControl,T1071,0.87,101.32.51.98,WKSTN-0004,user038@corp.local,CN,TruePositive
+10068,Credential Dumping Attempt,CredentialAccess,T1003,0.81,101.32.189.91,WKSTN-0051,user005@corp.local,CN,TruePositive
+10068,Token Theft via OAuth,InitialAccess,T1528,0.98,101.32.51.98,WKSTN-0004,user038@corp.local,CN,TruePositive
+10068,Anomalous DNS Query Volume,Exfiltration,T1048,0.86,101.32.186.42,WKSTN-0072,user012@corp.local,CN,TruePositive
+10069,New Admin Account Created,Persistence,T1136,0.65,185.107.195.153,WKSTN-0079,user012@corp.local,NL,TruePositive
+10069,Shadow Copy Deletion Detected,Impact,T1490,0.71,185.107.32.99,WKSTN-0031,user012@corp.local,NL,TruePositive
+10069,C2 Beaconing Detected,CommandAndControl,T1071,0.75,185.107.239.136,WKSTN-0043,user006@corp.local,NL,TruePositive
+10069,Lateral Movement via SMB,LateralMovement,T1021,0.6,185.107.81.203,WKSTN-0049,user023@corp.local,NL,TruePositive
+10069,Suspicious Sign-in Activity,InitialAccess,T1078,0.95,185.107.32.99,WKSTN-0022,user012@corp.local,NL,TruePositive
+10069,Malware Detected on Endpoint,DefenseEvasion,T1027,0.84,185.107.216.153,WKSTN-0074,user007@corp.local,NL,TruePositive
+10070,Suspicious Sign-in Activity,InitialAccess,T1078,0.95,185.220.176.155,WKSTN-0079,user006@corp.local,RU,TruePositive
+10070,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.6,185.107.81.203,WKSTN-0038,user028@corp.local,NL,TruePositive
+10070,Anomalous DNS Query Volume,Exfiltration,T1048,0.57,49.36.204.93,WKSTN-0038,user020@corp.local,IN,TruePositive
+10070,Phishing Email Link Clicked,InitialAccess,T1566,0.77,104.21.3.195,WKSTN-0077,user003@corp.local,US,TruePositive
+10070,Malicious PowerShell Execution,Execution,T1059,0.9,91.66.36.156,WKSTN-0038,user003@corp.local,DE,TruePositive
+10070,Lateral Movement via SMB,LateralMovement,T1021,0.63,49.36.252.24,WKSTN-0048,user003@corp.local,IN,TruePositive
+10070,Token Theft via OAuth,InitialAccess,T1528,0.59,101.32.119.222,WKSTN-0013,user010@corp.local,CN,TruePositive
+10071,Recon Port Scan from Internal Host,Discovery,T1046,0.73,185.107.195.153,WKSTN-0030,user031@corp.local,NL,TruePositive
+10071,Password Spray Attack Detected,CredentialAccess,T1110,0.6,185.107.56.40,WKSTN-0019,user034@corp.local,NL,TruePositive
+10071,Brute Force on Login Page,CredentialAccess,T1110,0.61,185.107.81.203,WKSTN-0025,user011@corp.local,NL,TruePositive
+10071,DLL Side-Loading Detected,DefenseEvasion,T1574,0.93,185.107.239.136,WKSTN-0019,user038@corp.local,NL,TruePositive
+10072,Brute Force on Login Page,CredentialAccess,T1110,0.79,101.32.189.91,WKSTN-0076,user005@corp.local,CN,TruePositive
+10072,Recon Port Scan from Internal Host,Discovery,T1046,0.89,101.32.142.117,WKSTN-0075,user005@corp.local,CN,TruePositive
+10072,Shadow Copy Deletion Detected,Impact,T1490,0.95,101.32.107.172,WKSTN-0045,user019@corp.local,CN,TruePositive
+10072,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.67,101.32.186.42,WKSTN-0012,user031@corp.local,CN,TruePositive
+10073,Password Spray Attack Detected,CredentialAccess,T1110,0.26,177.67.28.59,WKSTN-0048,user031@corp.local,BR,BenignPositive
+10073,Brute Force on Login Page,CredentialAccess,T1110,0.64,177.67.108.234,WKSTN-0013,user018@corp.local,BR,BenignPositive
+10073,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.36,177.67.108.234,WKSTN-0042,user029@corp.local,BR,BenignPositive
+10074,Data Exfiltration to External IP,Exfiltration,T1041,0.14,177.67.161.103,WKSTN-0065,user005@corp.local,BR,FalsePositive
+10074,Credential Dumping Attempt,CredentialAccess,T1003,0.29,177.67.28.59,WKSTN-0025,user012@corp.local,BR,FalsePositive
+10074,Suspicious Scheduled Task,Persistence,T1053,0.25,177.67.137.17,WKSTN-0047,user003@corp.local,BR,FalsePositive
+10074,Token Theft via OAuth,InitialAccess,T1528,0.24,177.67.234.37,WKSTN-0016,user033@corp.local,BR,FalsePositive
+10074,Malware Detected on Endpoint,DefenseEvasion,T1027,0.21,177.67.234.37,WKSTN-0061,user039@corp.local,BR,FalsePositive
+10075,Malicious PowerShell Execution,Execution,T1059,0.52,101.32.107.172,WKSTN-0029,user014@corp.local,CN,BenignPositive
+10075,New Admin Account Created,Persistence,T1136,0.44,101.32.189.91,WKSTN-0002,user002@corp.local,CN,BenignPositive
+10075,Suspicious Sign-in Activity,InitialAccess,T1078,0.49,101.32.107.172,WKSTN-0034,user001@corp.local,CN,BenignPositive
+10075,Brute Force on Login Page,CredentialAccess,T1110,0.35,101.32.142.117,WKSTN-0059,user025@corp.local,CN,BenignPositive
+10076,Phishing Email Link Clicked,InitialAccess,T1566,0.94,101.32.186.42,WKSTN-0042,user026@corp.local,CN,TruePositive
+10076,Suspicious Sign-in Activity,InitialAccess,T1078,0.91,101.32.40.219,WKSTN-0008,user026@corp.local,CN,TruePositive
+10076,DLL Side-Loading Detected,DefenseEvasion,T1574,1.0,101.32.142.117,WKSTN-0064,user009@corp.local,CN,TruePositive
+10076,Malware Detected on Endpoint,DefenseEvasion,T1027,0.87,101.32.142.117,WKSTN-0075,user026@corp.local,CN,TruePositive
+10076,New Admin Account Created,Persistence,T1136,0.96,101.32.51.98,WKSTN-0061,user015@corp.local,CN,TruePositive
+10077,New Admin Account Created,Persistence,T1136,0.74,101.32.51.98,WKSTN-0040,user015@corp.local,CN,TruePositive
+10077,Phishing Email Link Clicked,InitialAccess,T1566,0.57,101.32.119.222,WKSTN-0061,user030@corp.local,CN,TruePositive
+10077,Token Theft via OAuth,InitialAccess,T1528,0.86,101.32.186.42,WKSTN-0024,user033@corp.local,CN,TruePositive
+10077,C2 Beaconing Detected,CommandAndControl,T1071,1.0,101.32.142.117,WKSTN-0018,user036@corp.local,CN,TruePositive
+10077,Anomalous DNS Query Volume,Exfiltration,T1048,0.94,101.32.107.172,WKSTN-0024,user030@corp.local,CN,TruePositive
+10077,Malware Detected on Endpoint,DefenseEvasion,T1027,0.84,101.32.186.42,WKSTN-0041,user036@corp.local,CN,TruePositive
+10077,Brute Force on Login Page,CredentialAccess,T1110,0.89,101.32.119.222,WKSTN-0074,user036@corp.local,CN,TruePositive
+10078,Brute Force on Login Page,CredentialAccess,T1110,0.64,185.107.81.203,WKSTN-0068,user001@corp.local,NL,TruePositive
+10078,Suspicious Scheduled Task,Persistence,T1053,0.69,185.107.239.136,WKSTN-0045,user015@corp.local,NL,TruePositive
+10078,Token Theft via OAuth,InitialAccess,T1528,0.57,185.107.195.153,WKSTN-0055,user011@corp.local,NL,TruePositive
+10078,Shadow Copy Deletion Detected,Impact,T1490,0.7,185.107.195.153,WKSTN-0018,user022@corp.local,NL,TruePositive
+10078,Suspicious Sign-in Activity,InitialAccess,T1078,0.65,185.107.81.203,WKSTN-0055,user026@corp.local,NL,TruePositive
+10079,Malware Detected on Endpoint,DefenseEvasion,T1027,0.84,185.220.185.148,WKSTN-0014,user039@corp.local,RU,TruePositive
+10079,Password Spray Attack Detected,CredentialAccess,T1110,0.66,185.220.176.155,WKSTN-0071,user011@corp.local,RU,TruePositive
+10079,Brute Force on Login Page,CredentialAccess,T1110,0.85,185.220.22.187,WKSTN-0013,user001@corp.local,RU,TruePositive
+10080,Suspicious Scheduled Task,Persistence,T1053,0.33,177.67.16.207,WKSTN-0018,user032@corp.local,BR,BenignPositive
+10080,Phishing Email Link Clicked,InitialAccess,T1566,0.31,177.67.137.17,WKSTN-0038,user023@corp.local,BR,BenignPositive
+10080,DLL Side-Loading Detected,DefenseEvasion,T1574,0.26,177.67.137.17,WKSTN-0001,user031@corp.local,BR,BenignPositive
+10080,Email Rule Created for Forwarding,Collection,T1114,0.28,177.67.234.37,WKSTN-0066,user010@corp.local,BR,BenignPositive
+10081,Anomalous DNS Query Volume,Exfiltration,T1048,0.59,104.21.229.151,WKSTN-0015,user021@corp.local,US,TruePositive
+10081,Data Exfiltration to External IP,Exfiltration,T1041,0.98,104.21.57.7,WKSTN-0057,user011@corp.local,US,TruePositive
+10081,Password Spray Attack Detected,CredentialAccess,T1110,0.73,104.21.229.151,WKSTN-0038,user012@corp.local,US,TruePositive
+10081,Phishing Email Link Clicked,InitialAccess,T1566,0.6,104.21.142.208,WKSTN-0022,user031@corp.local,US,TruePositive
+10081,Lateral Movement via SMB,LateralMovement,T1021,0.91,104.21.216.9,WKSTN-0062,user030@corp.local,US,TruePositive
+10081,Suspicious Scheduled Task,Persistence,T1053,0.77,104.21.216.9,WKSTN-0017,user023@corp.local,US,TruePositive
+10081,Suspicious Sign-in Activity,InitialAccess,T1078,0.84,104.21.3.195,WKSTN-0038,user030@corp.local,US,TruePositive
+10082,Ransomware File Encryption,Impact,T1486,0.62,49.36.252.24,WKSTN-0050,user016@corp.local,IN,TruePositive
+10082,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.93,49.36.135.36,WKSTN-0065,user037@corp.local,IN,TruePositive
+10083,Token Theft via OAuth,InitialAccess,T1528,0.16,91.66.112.176,WKSTN-0010,user016@corp.local,DE,FalsePositive
+10083,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.34,91.66.36.156,WKSTN-0016,user032@corp.local,DE,FalsePositive
+10083,Ransomware File Encryption,Impact,T1486,0.19,91.66.36.156,WKSTN-0072,user026@corp.local,DE,FalsePositive
+10083,Email Rule Created for Forwarding,Collection,T1114,0.33,91.66.236.98,WKSTN-0059,user033@corp.local,DE,FalsePositive
+10083,Anomalous DNS Query Volume,Exfiltration,T1048,0.17,91.66.125.42,WKSTN-0077,user030@corp.local,DE,FalsePositive
+10083,Suspicious Sign-in Activity,InitialAccess,T1078,0.23,91.66.166.216,WKSTN-0010,user008@corp.local,DE,FalsePositive
+10083,Shadow Copy Deletion Detected,Impact,T1490,0.25,91.66.138.254,WKSTN-0048,user019@corp.local,DE,FalsePositive
+10083,Phishing Email Link Clicked,InitialAccess,T1566,0.04,91.66.166.216,WKSTN-0053,user009@corp.local,DE,FalsePositive
+10084,Data Exfiltration to External IP,Exfiltration,T1041,0.61,185.220.150.213,WKSTN-0065,user026@corp.local,RU,TruePositive
+10084,Credential Dumping Attempt,CredentialAccess,T1003,0.97,185.220.49.92,WKSTN-0062,user028@corp.local,RU,TruePositive
+10084,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.85,185.220.135.207,WKSTN-0028,user009@corp.local,RU,TruePositive
+10084,Phishing Email Link Clicked,InitialAccess,T1566,0.67,185.220.193.21,WKSTN-0032,user026@corp.local,RU,TruePositive
+10084,Suspicious Scheduled Task,Persistence,T1053,0.68,101.32.148.253,WKSTN-0066,user026@corp.local,CN,TruePositive
+10084,Suspicious Sign-in Activity,InitialAccess,T1078,0.87,185.220.185.148,WKSTN-0028,user013@corp.local,RU,TruePositive
+10085,DLL Side-Loading Detected,DefenseEvasion,T1574,0.57,101.32.189.91,WKSTN-0055,user019@corp.local,CN,BenignPositive
+10085,Recon Port Scan from Internal Host,Discovery,T1046,0.52,101.32.35.12,WKSTN-0023,user025@corp.local,CN,BenignPositive
+10085,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.59,101.32.148.253,WKSTN-0019,user019@corp.local,CN,BenignPositive
+10085,Phishing Email Link Clicked,InitialAccess,T1566,0.58,101.32.40.219,WKSTN-0023,user035@corp.local,CN,BenignPositive
+10085,Malware Detected on Endpoint,DefenseEvasion,T1027,0.41,101.32.189.91,WKSTN-0072,user015@corp.local,CN,BenignPositive
+10085,Anomalous DNS Query Volume,Exfiltration,T1048,0.64,101.32.35.12,WKSTN-0041,user025@corp.local,CN,BenignPositive
+10085,Ransomware File Encryption,Impact,T1486,0.58,101.32.119.222,WKSTN-0057,user013@corp.local,CN,BenignPositive
+10086,Recon Port Scan from Internal Host,Discovery,T1046,0.27,49.36.134.192,WKSTN-0076,user033@corp.local,IN,BenignPositive
+10086,Credential Dumping Attempt,CredentialAccess,T1003,0.59,49.36.204.93,WKSTN-0076,user009@corp.local,IN,BenignPositive
+10086,Email Rule Created for Forwarding,Collection,T1114,0.62,49.36.24.221,WKSTN-0076,user010@corp.local,IN,BenignPositive
+10086,New Admin Account Created,Persistence,T1136,0.39,49.36.204.93,WKSTN-0071,user032@corp.local,IN,BenignPositive
+10086,Data Exfiltration to External IP,Exfiltration,T1041,0.32,49.36.112.36,WKSTN-0076,user034@corp.local,IN,BenignPositive
+10086,Malicious PowerShell Execution,Execution,T1059,0.29,49.36.134.192,WKSTN-0052,user027@corp.local,IN,BenignPositive
+10086,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.63,49.36.112.36,WKSTN-0028,user022@corp.local,IN,BenignPositive
+10087,Malware Detected on Endpoint,DefenseEvasion,T1027,0.56,177.67.16.207,WKSTN-0037,user001@corp.local,BR,TruePositive
+10087,Data Exfiltration to External IP,Exfiltration,T1041,0.84,177.67.234.37,WKSTN-0015,user001@corp.local,BR,TruePositive
+10087,Ransomware File Encryption,Impact,T1486,0.79,177.67.16.207,WKSTN-0069,user011@corp.local,BR,TruePositive
+10087,Recon Port Scan from Internal Host,Discovery,T1046,0.93,177.67.137.17,WKSTN-0055,user014@corp.local,BR,TruePositive
+10087,Password Spray Attack Detected,CredentialAccess,T1110,0.56,177.67.255.102,WKSTN-0020,user005@corp.local,BR,TruePositive
+10087,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.91,177.67.28.59,WKSTN-0015,user001@corp.local,BR,TruePositive
+10088,Anomalous DNS Query Volume,Exfiltration,T1048,0.55,104.21.142.208,WKSTN-0009,user008@corp.local,US,BenignPositive
+10088,Suspicious Scheduled Task,Persistence,T1053,0.37,104.21.114.36,WKSTN-0014,user023@corp.local,US,BenignPositive
+10088,Brute Force on Login Page,CredentialAccess,T1110,0.62,104.21.47.98,WKSTN-0030,user006@corp.local,US,BenignPositive
+10088,Data Exfiltration to External IP,Exfiltration,T1041,0.34,104.21.57.7,WKSTN-0030,user031@corp.local,US,BenignPositive
+10088,Recon Port Scan from Internal Host,Discovery,T1046,0.37,104.21.110.246,WKSTN-0019,user019@corp.local,US,BenignPositive
+10088,Credential Dumping Attempt,CredentialAccess,T1003,0.31,104.21.229.151,WKSTN-0072,user001@corp.local,US,BenignPositive
+10089,Brute Force on Login Page,CredentialAccess,T1110,0.07,104.21.101.184,WKSTN-0045,user014@corp.local,US,FalsePositive
+10089,Recon Port Scan from Internal Host,Discovery,T1046,0.29,104.21.216.9,WKSTN-0077,user012@corp.local,US,FalsePositive
+10090,Data Exfiltration to External IP,Exfiltration,T1041,0.98,104.21.13.144,WKSTN-0063,user004@corp.local,US,TruePositive
+10090,Recon Port Scan from Internal Host,Discovery,T1046,0.69,104.21.111.60,WKSTN-0025,user004@corp.local,US,TruePositive
+10090,Malicious PowerShell Execution,Execution,T1059,0.91,104.21.101.184,WKSTN-0047,user010@corp.local,US,TruePositive
+10091,Anomalous DNS Query Volume,Exfiltration,T1048,0.84,185.220.63.250,WKSTN-0023,user032@corp.local,RU,TruePositive
+10091,Malware Detected on Endpoint,DefenseEvasion,T1027,0.95,185.220.135.207,WKSTN-0056,user013@corp.local,RU,TruePositive
+10091,C2 Beaconing Detected,CommandAndControl,T1071,0.65,185.220.185.148,WKSTN-0076,user038@corp.local,RU,TruePositive
+10091,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.73,185.220.185.148,WKSTN-0047,user015@corp.local,RU,TruePositive
+10091,Token Theft via OAuth,InitialAccess,T1528,0.93,49.36.126.191,WKSTN-0031,user015@corp.local,IN,TruePositive
+10092,Lateral Movement via SMB,LateralMovement,T1021,0.85,177.67.16.207,WKSTN-0058,user009@corp.local,BR,TruePositive
+10092,Shadow Copy Deletion Detected,Impact,T1490,0.57,177.67.255.102,WKSTN-0006,user009@corp.local,BR,TruePositive
+10092,C2 Beaconing Detected,CommandAndControl,T1071,0.93,177.67.16.207,WKSTN-0036,user034@corp.local,BR,TruePositive
+10092,Token Theft via OAuth,InitialAccess,T1528,0.84,177.67.161.103,WKSTN-0076,user009@corp.local,BR,TruePositive
+10092,Malware Detected on Endpoint,DefenseEvasion,T1027,0.73,177.67.108.234,WKSTN-0067,user009@corp.local,BR,TruePositive
+10092,Suspicious Sign-in Activity,InitialAccess,T1078,0.95,177.67.234.37,WKSTN-0058,user039@corp.local,BR,TruePositive
+10092,Phishing Email Link Clicked,InitialAccess,T1566,0.62,177.67.137.17,WKSTN-0028,user009@corp.local,BR,TruePositive
+10092,Brute Force on Login Page,CredentialAccess,T1110,0.77,177.67.16.207,WKSTN-0015,user027@corp.local,BR,TruePositive
+10093,Ransomware File Encryption,Impact,T1486,0.63,91.66.87.137,WKSTN-0003,user027@corp.local,DE,TruePositive
+10093,Password Spray Attack Detected,CredentialAccess,T1110,0.94,91.66.236.98,WKSTN-0061,user014@corp.local,DE,TruePositive
+10093,C2 Beaconing Detected,CommandAndControl,T1071,0.67,91.66.87.137,WKSTN-0066,user012@corp.local,DE,TruePositive
+10093,Lateral Movement via SMB,LateralMovement,T1021,0.56,91.66.36.156,WKSTN-0014,user027@corp.local,DE,TruePositive
+10093,Recon Port Scan from Internal Host,Discovery,T1046,0.94,91.66.87.137,WKSTN-0005,user027@corp.local,DE,TruePositive
+10094,Recon Port Scan from Internal Host,Discovery,T1046,0.71,177.67.255.102,WKSTN-0049,user009@corp.local,BR,TruePositive
+10094,Suspicious Sign-in Activity,InitialAccess,T1078,0.89,177.67.16.207,WKSTN-0078,user009@corp.local,BR,TruePositive
+10094,Suspicious Scheduled Task,Persistence,T1053,0.55,177.67.108.234,WKSTN-0025,user035@corp.local,BR,TruePositive
+10094,DLL Side-Loading Detected,DefenseEvasion,T1574,0.73,177.67.16.207,WKSTN-0041,user025@corp.local,BR,TruePositive
+10094,Shadow Copy Deletion Detected,Impact,T1490,0.71,177.67.108.234,WKSTN-0073,user009@corp.local,BR,TruePositive
+10094,Lateral Movement via SMB,LateralMovement,T1021,0.8,177.67.255.102,WKSTN-0048,user036@corp.local,BR,TruePositive
+10095,Phishing Email Link Clicked,InitialAccess,T1566,0.62,101.32.142.117,WKSTN-0007,user036@corp.local,CN,TruePositive
+10095,Ransomware File Encryption,Impact,T1486,0.59,101.32.116.198,WKSTN-0056,user031@corp.local,CN,TruePositive
+10095,Data Exfiltration to External IP,Exfiltration,T1041,0.72,101.32.51.98,WKSTN-0018,user026@corp.local,CN,TruePositive
+10095,Lateral Movement via SMB,LateralMovement,T1021,0.84,101.32.107.172,WKSTN-0023,user026@corp.local,CN,TruePositive
+10095,Shadow Copy Deletion Detected,Impact,T1490,0.57,101.32.40.219,WKSTN-0018,user034@corp.local,CN,TruePositive
+10096,Shadow Copy Deletion Detected,Impact,T1490,0.23,177.67.16.207,WKSTN-0046,user018@corp.local,BR,FalsePositive
+10096,Lateral Movement via SMB,LateralMovement,T1021,0.1,177.67.28.59,WKSTN-0071,user005@corp.local,BR,FalsePositive
+10096,Password Spray Attack Detected,CredentialAccess,T1110,0.08,177.67.161.55,WKSTN-0036,user023@corp.local,BR,FalsePositive
+10096,Malware Detected on Endpoint,DefenseEvasion,T1027,0.06,177.67.255.102,WKSTN-0030,user037@corp.local,BR,FalsePositive
+10096,Ransomware File Encryption,Impact,T1486,0.33,177.67.16.207,WKSTN-0030,user033@corp.local,BR,FalsePositive
+10096,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.09,177.67.108.234,WKSTN-0074,user035@corp.local,BR,FalsePositive
+10097,Data Exfiltration to External IP,Exfiltration,T1041,0.91,91.66.112.176,WKSTN-0030,user015@corp.local,DE,TruePositive
+10097,Email Rule Created for Forwarding,Collection,T1114,0.59,91.66.136.180,WKSTN-0059,user017@corp.local,DE,TruePositive
+10097,Suspicious Sign-in Activity,InitialAccess,T1078,0.65,91.66.36.156,WKSTN-0046,user012@corp.local,DE,TruePositive
+10097,Token Theft via OAuth,InitialAccess,T1528,0.66,91.66.87.137,WKSTN-0026,user013@corp.local,DE,TruePositive
+10097,Phishing Email Link Clicked,InitialAccess,T1566,0.62,91.66.125.42,WKSTN-0046,user022@corp.local,DE,TruePositive
+10098,Shadow Copy Deletion Detected,Impact,T1490,0.17,104.21.140.63,WKSTN-0041,user031@corp.local,US,FalsePositive
+10098,Suspicious Sign-in Activity,InitialAccess,T1078,0.1,104.21.216.88,WKSTN-0066,user012@corp.local,US,FalsePositive
+10099,Password Spray Attack Detected,CredentialAccess,T1110,0.16,185.107.195.153,WKSTN-0023,user023@corp.local,NL,FalsePositive
+10099,DLL Side-Loading Detected,DefenseEvasion,T1574,0.24,185.107.32.99,WKSTN-0002,user021@corp.local,NL,FalsePositive
+10099,Suspicious Scheduled Task,Persistence,T1053,0.07,185.107.216.153,WKSTN-0034,user024@corp.local,NL,FalsePositive
+10100,Lateral Movement via SMB,LateralMovement,T1021,0.61,185.220.63.250,WKSTN-0074,user018@corp.local,RU,TruePositive
+10100,Token Theft via OAuth,InitialAccess,T1528,0.64,185.220.235.138,WKSTN-0049,user036@corp.local,RU,TruePositive
+10100,Suspicious Scheduled Task,Persistence,T1053,0.95,104.21.216.9,WKSTN-0047,user022@corp.local,US,TruePositive
+10100,Credential Dumping Attempt,CredentialAccess,T1003,0.73,185.220.235.138,WKSTN-0007,user022@corp.local,RU,TruePositive
+10101,Anomalous DNS Query Volume,Exfiltration,T1048,0.3,185.220.185.148,WKSTN-0053,user017@corp.local,RU,BenignPositive
+10101,Token Theft via OAuth,InitialAccess,T1528,0.32,185.220.98.181,WKSTN-0069,user013@corp.local,RU,BenignPositive
+10101,Phishing Email Link Clicked,InitialAccess,T1566,0.56,185.220.63.250,WKSTN-0063,user021@corp.local,RU,BenignPositive
+10101,Data Exfiltration to External IP,Exfiltration,T1041,0.6,185.220.193.21,WKSTN-0019,user019@corp.local,RU,BenignPositive
+10101,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.28,185.220.193.21,WKSTN-0010,user037@corp.local,RU,BenignPositive
+10101,C2 Beaconing Detected,CommandAndControl,T1071,0.49,185.220.63.250,WKSTN-0035,user021@corp.local,RU,BenignPositive
+10101,Lateral Movement via SMB,LateralMovement,T1021,0.64,185.220.150.213,WKSTN-0067,user024@corp.local,RU,BenignPositive
+10102,Malicious PowerShell Execution,Execution,T1059,0.89,185.220.150.213,WKSTN-0068,user002@corp.local,RU,TruePositive
+10102,Credential Dumping Attempt,CredentialAccess,T1003,0.88,101.32.116.198,WKSTN-0032,user025@corp.local,CN,TruePositive
+10102,Lateral Movement via SMB,LateralMovement,T1021,0.94,101.32.35.12,WKSTN-0042,user016@corp.local,CN,TruePositive
+10102,Brute Force on Login Page,CredentialAccess,T1110,0.75,185.107.195.153,WKSTN-0073,user016@corp.local,NL,TruePositive
+10102,Phishing Email Link Clicked,InitialAccess,T1566,0.62,101.32.116.198,WKSTN-0034,user016@corp.local,CN,TruePositive
+10103,New Admin Account Created,Persistence,T1136,0.89,104.21.216.88,WKSTN-0045,user031@corp.local,US,TruePositive
+10103,Token Theft via OAuth,InitialAccess,T1528,0.72,104.21.47.98,WKSTN-0045,user009@corp.local,US,TruePositive
+10104,Ransomware File Encryption,Impact,T1486,0.63,177.67.108.234,WKSTN-0053,user035@corp.local,BR,TruePositive
+10104,Anomalous DNS Query Volume,Exfiltration,T1048,0.67,177.67.161.103,WKSTN-0058,user025@corp.local,BR,TruePositive
+10104,Malicious PowerShell Execution,Execution,T1059,0.99,177.67.137.17,WKSTN-0049,user025@corp.local,BR,TruePositive
+10104,Suspicious Scheduled Task,Persistence,T1053,0.65,177.67.108.234,WKSTN-0002,user025@corp.local,BR,TruePositive
+10104,Shadow Copy Deletion Detected,Impact,T1490,1.0,177.67.137.17,WKSTN-0064,user025@corp.local,BR,TruePositive
+10105,Malicious PowerShell Execution,Execution,T1059,0.59,49.36.24.221,WKSTN-0043,user012@corp.local,IN,BenignPositive
+10105,C2 Beaconing Detected,CommandAndControl,T1071,0.4,49.36.135.36,WKSTN-0032,user008@corp.local,IN,BenignPositive
+10105,Password Spray Attack Detected,CredentialAccess,T1110,0.46,49.36.135.36,WKSTN-0013,user013@corp.local,IN,BenignPositive
+10105,Anomalous DNS Query Volume,Exfiltration,T1048,0.5,49.36.252.24,WKSTN-0021,user020@corp.local,IN,BenignPositive
+10105,Brute Force on Login Page,CredentialAccess,T1110,0.33,49.36.126.191,WKSTN-0039,user017@corp.local,IN,BenignPositive
+10106,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.99,185.107.195.153,WKSTN-0002,user016@corp.local,NL,TruePositive
+10106,Suspicious Sign-in Activity,InitialAccess,T1078,0.62,185.107.239.136,WKSTN-0032,user024@corp.local,NL,TruePositive
+10107,Malware Detected on Endpoint,DefenseEvasion,T1027,0.9,49.36.134.192,WKSTN-0072,user004@corp.local,IN,TruePositive
+10107,C2 Beaconing Detected,CommandAndControl,T1071,0.88,49.36.24.221,WKSTN-0046,user002@corp.local,IN,TruePositive
+10108,Token Theft via OAuth,InitialAccess,T1528,0.62,104.21.13.144,WKSTN-0071,user039@corp.local,US,TruePositive
+10108,Credential Dumping Attempt,CredentialAccess,T1003,0.72,104.21.81.179,WKSTN-0070,user019@corp.local,US,TruePositive
+10108,Lateral Movement via SMB,LateralMovement,T1021,0.9,104.21.142.208,WKSTN-0047,user002@corp.local,US,TruePositive
+10108,Malware Detected on Endpoint,DefenseEvasion,T1027,0.79,104.21.114.36,WKSTN-0025,user035@corp.local,US,TruePositive
+10109,Shadow Copy Deletion Detected,Impact,T1490,0.33,185.107.195.153,WKSTN-0020,user005@corp.local,NL,FalsePositive
+10109,New Admin Account Created,Persistence,T1136,0.01,185.107.81.203,WKSTN-0013,user007@corp.local,NL,FalsePositive
+10109,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.09,185.107.239.136,WKSTN-0076,user032@corp.local,NL,FalsePositive
+10109,Suspicious Scheduled Task,Persistence,T1053,0.32,185.107.195.153,WKSTN-0020,user005@corp.local,NL,FalsePositive
+10109,Recon Port Scan from Internal Host,Discovery,T1046,0.13,185.107.56.40,WKSTN-0008,user030@corp.local,NL,FalsePositive
+10110,Shadow Copy Deletion Detected,Impact,T1490,0.13,91.66.36.156,WKSTN-0069,user007@corp.local,DE,FalsePositive
+10110,Anomalous DNS Query Volume,Exfiltration,T1048,0.2,91.66.125.42,WKSTN-0023,user037@corp.local,DE,FalsePositive
+10110,DLL Side-Loading Detected,DefenseEvasion,T1574,0.25,91.66.36.156,WKSTN-0059,user037@corp.local,DE,FalsePositive
+10110,Password Spray Attack Detected,CredentialAccess,T1110,0.12,91.66.87.137,WKSTN-0065,user012@corp.local,DE,FalsePositive
+10110,Malicious PowerShell Execution,Execution,T1059,0.35,91.66.166.216,WKSTN-0071,user023@corp.local,DE,FalsePositive
+10110,Suspicious Scheduled Task,Persistence,T1053,0.21,91.66.112.176,WKSTN-0042,user028@corp.local,DE,FalsePositive
+10110,C2 Beaconing Detected,CommandAndControl,T1071,0.13,91.66.112.176,WKSTN-0033,user036@corp.local,DE,FalsePositive
+10111,Shadow Copy Deletion Detected,Impact,T1490,0.96,91.66.125.42,WKSTN-0036,user003@corp.local,DE,TruePositive
+10111,Suspicious Sign-in Activity,InitialAccess,T1078,0.67,91.66.36.156,WKSTN-0018,user003@corp.local,DE,TruePositive
+10111,DLL Side-Loading Detected,DefenseEvasion,T1574,0.73,91.66.125.42,WKSTN-0074,user003@corp.local,DE,TruePositive
+10111,C2 Beaconing Detected,CommandAndControl,T1071,0.92,91.66.138.254,WKSTN-0074,user012@corp.local,DE,TruePositive
+10111,New Admin Account Created,Persistence,T1136,0.96,91.66.136.180,WKSTN-0008,user037@corp.local,DE,TruePositive
+10112,Shadow Copy Deletion Detected,Impact,T1490,0.78,101.32.35.12,WKSTN-0042,user008@corp.local,CN,TruePositive
+10112,Suspicious Sign-in Activity,InitialAccess,T1078,0.81,101.32.35.12,WKSTN-0077,user026@corp.local,CN,TruePositive
+10112,Brute Force on Login Page,CredentialAccess,T1110,0.7,101.32.142.117,WKSTN-0017,user008@corp.local,CN,TruePositive
+10112,Password Spray Attack Detected,CredentialAccess,T1110,0.9,101.32.142.117,WKSTN-0056,user008@corp.local,CN,TruePositive
+10113,Email Rule Created for Forwarding,Collection,T1114,0.86,185.107.81.203,WKSTN-0042,user032@corp.local,NL,TruePositive
+10113,Credential Dumping Attempt,CredentialAccess,T1003,0.71,91.66.112.176,WKSTN-0051,user032@corp.local,DE,TruePositive
+10113,Recon Port Scan from Internal Host,Discovery,T1046,0.57,185.107.81.203,WKSTN-0057,user029@corp.local,NL,TruePositive
+10114,C2 Beaconing Detected,CommandAndControl,T1071,0.12,185.220.176.155,WKSTN-0003,user020@corp.local,RU,FalsePositive
+10114,Malicious PowerShell Execution,Execution,T1059,0.19,185.220.22.187,WKSTN-0034,user035@corp.local,RU,FalsePositive
+10114,Phishing Email Link Clicked,InitialAccess,T1566,0.02,185.220.49.92,WKSTN-0068,user025@corp.local,RU,FalsePositive
+10114,Password Spray Attack Detected,CredentialAccess,T1110,0.02,185.220.235.138,WKSTN-0035,user013@corp.local,RU,FalsePositive
+10114,Ransomware File Encryption,Impact,T1486,0.3,185.220.176.155,WKSTN-0047,user025@corp.local,RU,FalsePositive
+10114,New Admin Account Created,Persistence,T1136,0.34,185.220.193.21,WKSTN-0066,user015@corp.local,RU,FalsePositive
+10114,Email Rule Created for Forwarding,Collection,T1114,0.07,185.220.150.213,WKSTN-0024,user039@corp.local,RU,FalsePositive
+10114,Shadow Copy Deletion Detected,Impact,T1490,0.12,185.220.49.92,WKSTN-0040,user016@corp.local,RU,FalsePositive
+10115,Malware Detected on Endpoint,DefenseEvasion,T1027,0.63,49.36.135.36,WKSTN-0004,user017@corp.local,IN,BenignPositive
+10115,Shadow Copy Deletion Detected,Impact,T1490,0.29,49.36.134.192,WKSTN-0018,user022@corp.local,IN,BenignPositive
+10115,Email Rule Created for Forwarding,Collection,T1114,0.64,49.36.252.24,WKSTN-0055,user016@corp.local,IN,BenignPositive
+10115,New Admin Account Created,Persistence,T1136,0.51,49.36.24.221,WKSTN-0003,user035@corp.local,IN,BenignPositive
+10115,Ransomware File Encryption,Impact,T1486,0.61,49.36.134.192,WKSTN-0068,user020@corp.local,IN,BenignPositive
+10116,Malicious PowerShell Execution,Execution,T1059,0.98,185.107.239.136,WKSTN-0053,user011@corp.local,NL,TruePositive
+10116,Recon Port Scan from Internal Host,Discovery,T1046,0.63,185.107.239.136,WKSTN-0041,user018@corp.local,NL,TruePositive
+10116,Email Rule Created for Forwarding,Collection,T1114,0.86,177.67.108.234,WKSTN-0030,user015@corp.local,BR,TruePositive
+10116,Phishing Email Link Clicked,InitialAccess,T1566,0.87,185.107.32.99,WKSTN-0061,user011@corp.local,NL,TruePositive
+10116,Lateral Movement via SMB,LateralMovement,T1021,0.65,185.107.32.99,WKSTN-0041,user011@corp.local,NL,TruePositive
+10117,Suspicious Scheduled Task,Persistence,T1053,0.61,185.107.195.153,WKSTN-0059,user032@corp.local,NL,BenignPositive
+10117,Ransomware File Encryption,Impact,T1486,0.54,185.107.56.40,WKSTN-0049,user039@corp.local,NL,BenignPositive
+10117,Credential Dumping Attempt,CredentialAccess,T1003,0.6,185.107.195.153,WKSTN-0006,user007@corp.local,NL,BenignPositive
+10117,Recon Port Scan from Internal Host,Discovery,T1046,0.47,185.107.195.153,WKSTN-0006,user026@corp.local,NL,BenignPositive
+10117,Malicious PowerShell Execution,Execution,T1059,0.56,185.107.81.203,WKSTN-0039,user019@corp.local,NL,BenignPositive
+10118,New Admin Account Created,Persistence,T1136,0.56,91.66.36.156,WKSTN-0055,user033@corp.local,DE,BenignPositive
+10118,Password Spray Attack Detected,CredentialAccess,T1110,0.32,91.66.112.176,WKSTN-0004,user027@corp.local,DE,BenignPositive
+10118,DLL Side-Loading Detected,DefenseEvasion,T1574,0.53,91.66.166.216,WKSTN-0055,user006@corp.local,DE,BenignPositive
+10118,C2 Beaconing Detected,CommandAndControl,T1071,0.43,91.66.36.156,WKSTN-0055,user006@corp.local,DE,BenignPositive
+10119,DLL Side-Loading Detected,DefenseEvasion,T1574,0.31,104.21.214.57,WKSTN-0020,user037@corp.local,US,BenignPositive
+10119,Lateral Movement via SMB,LateralMovement,T1021,0.37,104.21.140.63,WKSTN-0058,user027@corp.local,US,BenignPositive
+10119,Brute Force on Login Page,CredentialAccess,T1110,0.56,104.21.44.152,WKSTN-0050,user013@corp.local,US,BenignPositive
+10119,Recon Port Scan from Internal Host,Discovery,T1046,0.49,104.21.216.88,WKSTN-0001,user032@corp.local,US,BenignPositive
+10120,Token Theft via OAuth,InitialAccess,T1528,0.5,185.220.22.187,WKSTN-0076,user036@corp.local,RU,BenignPositive
+10120,Data Exfiltration to External IP,Exfiltration,T1041,0.51,185.220.49.92,WKSTN-0076,user012@corp.local,RU,BenignPositive
+10120,Suspicious Scheduled Task,Persistence,T1053,0.38,185.220.49.92,WKSTN-0039,user037@corp.local,RU,BenignPositive
+10120,Email Rule Created for Forwarding,Collection,T1114,0.52,185.220.176.155,WKSTN-0021,user027@corp.local,RU,BenignPositive
+10120,Malicious PowerShell Execution,Execution,T1059,0.29,185.220.150.213,WKSTN-0005,user038@corp.local,RU,BenignPositive
+10121,Recon Port Scan from Internal Host,Discovery,T1046,0.86,101.32.119.222,WKSTN-0027,user005@corp.local,CN,TruePositive
+10121,Malicious PowerShell Execution,Execution,T1059,0.88,101.32.116.198,WKSTN-0062,user034@corp.local,CN,TruePositive
+10121,New Admin Account Created,Persistence,T1136,0.81,101.32.142.117,WKSTN-0055,user021@corp.local,CN,TruePositive
+10121,Token Theft via OAuth,InitialAccess,T1528,0.77,101.32.107.172,WKSTN-0064,user034@corp.local,CN,TruePositive
+10122,Phishing Email Link Clicked,InitialAccess,T1566,0.71,177.67.137.17,WKSTN-0043,user027@corp.local,BR,TruePositive
+10122,Suspicious Sign-in Activity,InitialAccess,T1078,0.69,185.107.81.203,WKSTN-0040,user017@corp.local,NL,TruePositive
+10122,Data Exfiltration to External IP,Exfiltration,T1041,0.83,177.67.16.207,WKSTN-0073,user022@corp.local,BR,TruePositive
+10123,Token Theft via OAuth,InitialAccess,T1528,0.95,185.107.32.99,WKSTN-0069,user022@corp.local,NL,TruePositive
+10123,Password Spray Attack Detected,CredentialAccess,T1110,0.8,185.107.56.40,WKSTN-0041,user020@corp.local,NL,TruePositive
+10124,C2 Beaconing Detected,CommandAndControl,T1071,0.82,185.220.63.250,WKSTN-0074,user035@corp.local,RU,TruePositive
+10124,Anomalous DNS Query Volume,Exfiltration,T1048,0.87,185.220.176.155,WKSTN-0041,user020@corp.local,RU,TruePositive
+10125,Ransomware File Encryption,Impact,T1486,0.56,91.66.236.98,WKSTN-0064,user012@corp.local,DE,BenignPositive
+10125,Malware Detected on Endpoint,DefenseEvasion,T1027,0.61,91.66.36.156,WKSTN-0062,user029@corp.local,DE,BenignPositive
+10125,Data Exfiltration to External IP,Exfiltration,T1041,0.37,91.66.138.254,WKSTN-0068,user031@corp.local,DE,BenignPositive
+10125,New Admin Account Created,Persistence,T1136,0.33,91.66.36.156,WKSTN-0017,user034@corp.local,DE,BenignPositive
+10126,New Admin Account Created,Persistence,T1136,0.78,91.66.138.254,WKSTN-0001,user008@corp.local,DE,TruePositive
+10126,Password Spray Attack Detected,CredentialAccess,T1110,0.69,91.66.136.180,WKSTN-0027,user020@corp.local,DE,TruePositive
+10127,Anomalous DNS Query Volume,Exfiltration,T1048,0.79,101.32.35.12,WKSTN-0027,user036@corp.local,CN,TruePositive
+10127,C2 Beaconing Detected,CommandAndControl,T1071,0.83,185.107.216.153,WKSTN-0016,user011@corp.local,NL,TruePositive
+10127,Lateral Movement via SMB,LateralMovement,T1021,0.72,185.220.49.92,WKSTN-0014,user029@corp.local,RU,TruePositive
+10128,Shadow Copy Deletion Detected,Impact,T1490,0.97,91.66.125.42,WKSTN-0058,user035@corp.local,DE,TruePositive
+10128,Malware Detected on Endpoint,DefenseEvasion,T1027,0.59,91.66.87.137,WKSTN-0060,user038@corp.local,DE,TruePositive
+10129,Ransomware File Encryption,Impact,T1486,0.58,49.36.112.36,WKSTN-0004,user021@corp.local,IN,TruePositive
+10129,C2 Beaconing Detected,CommandAndControl,T1071,0.9,49.36.24.221,WKSTN-0030,user031@corp.local,IN,TruePositive
+10129,Anomalous DNS Query Volume,Exfiltration,T1048,0.7,49.36.126.191,WKSTN-0014,user031@corp.local,IN,TruePositive
+10129,Malware Detected on Endpoint,DefenseEvasion,T1027,0.83,49.36.204.93,WKSTN-0031,user026@corp.local,IN,TruePositive
+10130,Malicious PowerShell Execution,Execution,T1059,0.23,185.220.185.148,WKSTN-0050,user016@corp.local,RU,FalsePositive
+10130,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.19,185.220.176.155,WKSTN-0042,user038@corp.local,RU,FalsePositive
+10130,Credential Dumping Attempt,CredentialAccess,T1003,0.21,185.220.135.207,WKSTN-0009,user020@corp.local,RU,FalsePositive
+10130,Suspicious Scheduled Task,Persistence,T1053,0.03,185.220.63.250,WKSTN-0008,user032@corp.local,RU,FalsePositive
+10130,DLL Side-Loading Detected,DefenseEvasion,T1574,0.16,185.220.98.181,WKSTN-0020,user001@corp.local,RU,FalsePositive
+10130,New Admin Account Created,Persistence,T1136,0.24,185.220.98.181,WKSTN-0027,user037@corp.local,RU,FalsePositive
+10131,Malware Detected on Endpoint,DefenseEvasion,T1027,0.55,101.32.119.222,WKSTN-0007,user020@corp.local,CN,TruePositive
+10131,Malicious PowerShell Execution,Execution,T1059,0.87,101.32.116.198,WKSTN-0056,user002@corp.local,CN,TruePositive
+10131,Suspicious Sign-in Activity,InitialAccess,T1078,0.85,101.32.142.117,WKSTN-0028,user020@corp.local,CN,TruePositive
+10131,DLL Side-Loading Detected,DefenseEvasion,T1574,0.68,101.32.40.219,WKSTN-0020,user024@corp.local,CN,TruePositive
+10132,Token Theft via OAuth,InitialAccess,T1528,0.92,49.36.252.24,WKSTN-0071,user030@corp.local,IN,TruePositive
+10132,Suspicious Scheduled Task,Persistence,T1053,0.73,91.66.136.180,WKSTN-0035,user016@corp.local,DE,TruePositive
+10132,C2 Beaconing Detected,CommandAndControl,T1071,0.77,104.21.172.27,WKSTN-0075,user002@corp.local,US,TruePositive
+10132,Malicious PowerShell Execution,Execution,T1059,0.95,49.36.204.93,WKSTN-0019,user002@corp.local,IN,TruePositive
+10132,Recon Port Scan from Internal Host,Discovery,T1046,0.83,49.36.126.191,WKSTN-0040,user035@corp.local,IN,TruePositive
+10132,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.68,177.67.234.37,WKSTN-0038,user022@corp.local,BR,TruePositive
+10132,Brute Force on Login Page,CredentialAccess,T1110,0.81,177.67.108.234,WKSTN-0022,user002@corp.local,BR,TruePositive
+10132,Credential Dumping Attempt,CredentialAccess,T1003,0.78,49.36.135.36,WKSTN-0019,user002@corp.local,IN,TruePositive
+10133,Anomalous DNS Query Volume,Exfiltration,T1048,0.94,185.107.216.153,WKSTN-0068,user016@corp.local,NL,TruePositive
+10133,Suspicious Sign-in Activity,InitialAccess,T1078,0.9,185.107.195.153,WKSTN-0053,user010@corp.local,NL,TruePositive
+10133,Phishing Email Link Clicked,InitialAccess,T1566,0.57,185.107.81.203,WKSTN-0045,user018@corp.local,NL,TruePositive
+10133,Lateral Movement via SMB,LateralMovement,T1021,0.66,91.66.166.216,WKSTN-0069,user018@corp.local,DE,TruePositive
+10133,C2 Beaconing Detected,CommandAndControl,T1071,0.72,177.67.255.102,WKSTN-0058,user018@corp.local,BR,TruePositive
+10133,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.7,177.67.161.55,WKSTN-0035,user028@corp.local,BR,TruePositive
+10133,Ransomware File Encryption,Impact,T1486,0.88,185.107.32.99,WKSTN-0031,user018@corp.local,NL,TruePositive
+10133,DLL Side-Loading Detected,DefenseEvasion,T1574,0.55,49.36.134.192,WKSTN-0036,user018@corp.local,IN,TruePositive
+10134,DLL Side-Loading Detected,DefenseEvasion,T1574,0.07,104.21.229.151,WKSTN-0033,user015@corp.local,US,FalsePositive
+10134,Phishing Email Link Clicked,InitialAccess,T1566,0.33,104.21.114.36,WKSTN-0028,user004@corp.local,US,FalsePositive
+10135,Brute Force on Login Page,CredentialAccess,T1110,0.67,104.21.81.179,WKSTN-0042,user018@corp.local,US,TruePositive
+10135,Email Rule Created for Forwarding,Collection,T1114,0.67,104.21.13.144,WKSTN-0008,user025@corp.local,US,TruePositive
+10135,Lateral Movement via SMB,LateralMovement,T1021,0.82,104.21.216.9,WKSTN-0026,user039@corp.local,US,TruePositive
+10135,Phishing Email Link Clicked,InitialAccess,T1566,0.84,104.21.44.152,WKSTN-0017,user028@corp.local,US,TruePositive
+10135,Recon Port Scan from Internal Host,Discovery,T1046,0.9,104.21.140.63,WKSTN-0033,user039@corp.local,US,TruePositive
+10135,C2 Beaconing Detected,CommandAndControl,T1071,0.87,104.21.57.7,WKSTN-0017,user025@corp.local,US,TruePositive
+10135,Data Exfiltration to External IP,Exfiltration,T1041,0.79,104.21.216.88,WKSTN-0009,user039@corp.local,US,TruePositive
+10136,Email Rule Created for Forwarding,Collection,T1114,0.71,91.66.236.98,WKSTN-0012,user031@corp.local,DE,TruePositive
+10136,Recon Port Scan from Internal Host,Discovery,T1046,0.8,91.66.36.156,WKSTN-0023,user019@corp.local,DE,TruePositive
+10137,Brute Force on Login Page,CredentialAccess,T1110,0.01,49.36.219.230,WKSTN-0039,user009@corp.local,IN,FalsePositive
+10137,Phishing Email Link Clicked,InitialAccess,T1566,0.19,49.36.24.221,WKSTN-0039,user025@corp.local,IN,FalsePositive
+10137,Malware Detected on Endpoint,DefenseEvasion,T1027,0.02,49.36.24.221,WKSTN-0039,user002@corp.local,IN,FalsePositive
+10137,Token Theft via OAuth,InitialAccess,T1528,0.28,49.36.135.36,WKSTN-0039,user026@corp.local,IN,FalsePositive
+10137,Malicious PowerShell Execution,Execution,T1059,0.03,49.36.134.192,WKSTN-0039,user038@corp.local,IN,FalsePositive
+10138,C2 Beaconing Detected,CommandAndControl,T1071,0.6,185.220.98.181,WKSTN-0014,user003@corp.local,RU,TruePositive
+10138,Suspicious Sign-in Activity,InitialAccess,T1078,0.7,185.220.176.155,WKSTN-0052,user028@corp.local,RU,TruePositive
+10138,Lateral Movement via SMB,LateralMovement,T1021,0.63,185.220.63.250,WKSTN-0076,user014@corp.local,RU,TruePositive
+10138,Password Spray Attack Detected,CredentialAccess,T1110,0.62,185.220.135.207,WKSTN-0071,user011@corp.local,RU,TruePositive
+10138,New Admin Account Created,Persistence,T1136,0.72,185.220.135.207,WKSTN-0079,user003@corp.local,RU,TruePositive
+10138,Suspicious Scheduled Task,Persistence,T1053,0.59,185.220.176.155,WKSTN-0032,user003@corp.local,RU,TruePositive
+10138,Brute Force on Login Page,CredentialAccess,T1110,0.67,185.220.150.213,WKSTN-0032,user014@corp.local,RU,TruePositive
+10139,Shadow Copy Deletion Detected,Impact,T1490,0.08,91.66.138.254,WKSTN-0023,user027@corp.local,DE,FalsePositive
+10139,Password Spray Attack Detected,CredentialAccess,T1110,0.18,91.66.36.156,WKSTN-0070,user024@corp.local,DE,FalsePositive
+10139,Lateral Movement via SMB,LateralMovement,T1021,0.28,91.66.236.98,WKSTN-0023,user004@corp.local,DE,FalsePositive
+10139,Token Theft via OAuth,InitialAccess,T1528,0.32,91.66.166.216,WKSTN-0023,user012@corp.local,DE,FalsePositive
+10139,Malicious PowerShell Execution,Execution,T1059,0.22,91.66.236.98,WKSTN-0043,user014@corp.local,DE,FalsePositive
+10140,Password Spray Attack Detected,CredentialAccess,T1110,0.33,91.66.166.216,WKSTN-0054,user038@corp.local,DE,BenignPositive
+10140,Recon Port Scan from Internal Host,Discovery,T1046,0.34,91.66.125.42,WKSTN-0013,user008@corp.local,DE,BenignPositive
+10140,Lateral Movement via SMB,LateralMovement,T1021,0.48,91.66.112.176,WKSTN-0014,user015@corp.local,DE,BenignPositive
+10140,Email Rule Created for Forwarding,Collection,T1114,0.32,91.66.87.137,WKSTN-0059,user014@corp.local,DE,BenignPositive
+10140,Suspicious Sign-in Activity,InitialAccess,T1078,0.33,91.66.166.216,WKSTN-0035,user013@corp.local,DE,BenignPositive
+10140,Ransomware File Encryption,Impact,T1486,0.59,91.66.136.180,WKSTN-0014,user018@corp.local,DE,BenignPositive
+10140,Anomalous DNS Query Volume,Exfiltration,T1048,0.37,91.66.87.137,WKSTN-0014,user022@corp.local,DE,BenignPositive
+10140,Shadow Copy Deletion Detected,Impact,T1490,0.28,91.66.87.137,WKSTN-0030,user037@corp.local,DE,BenignPositive
+10141,Email Rule Created for Forwarding,Collection,T1114,0.61,177.67.137.17,WKSTN-0029,user021@corp.local,BR,BenignPositive
+10141,Token Theft via OAuth,InitialAccess,T1528,0.65,177.67.28.59,WKSTN-0006,user027@corp.local,BR,BenignPositive
+10141,Data Exfiltration to External IP,Exfiltration,T1041,0.43,177.67.255.102,WKSTN-0013,user034@corp.local,BR,BenignPositive
+10141,Anomalous DNS Query Volume,Exfiltration,T1048,0.39,177.67.28.59,WKSTN-0017,user027@corp.local,BR,BenignPositive
+10141,Suspicious Sign-in Activity,InitialAccess,T1078,0.53,177.67.28.59,WKSTN-0021,user031@corp.local,BR,BenignPositive
+10141,Malware Detected on Endpoint,DefenseEvasion,T1027,0.6,177.67.28.59,WKSTN-0018,user030@corp.local,BR,BenignPositive
+10141,Credential Dumping Attempt,CredentialAccess,T1003,0.59,177.67.161.55,WKSTN-0001,user030@corp.local,BR,BenignPositive
+10141,Recon Port Scan from Internal Host,Discovery,T1046,0.42,177.67.161.55,WKSTN-0028,user034@corp.local,BR,BenignPositive
+10142,Shadow Copy Deletion Detected,Impact,T1490,0.71,49.36.135.36,WKSTN-0006,user014@corp.local,IN,TruePositive
+10142,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.7,49.36.126.191,WKSTN-0011,user014@corp.local,IN,TruePositive
+10142,Password Spray Attack Detected,CredentialAccess,T1110,0.89,49.36.24.221,WKSTN-0027,user038@corp.local,IN,TruePositive
+10142,DLL Side-Loading Detected,DefenseEvasion,T1574,0.86,49.36.112.36,WKSTN-0011,user014@corp.local,IN,TruePositive
+10143,DLL Side-Loading Detected,DefenseEvasion,T1574,0.59,104.21.114.36,WKSTN-0012,user032@corp.local,US,TruePositive
+10143,Phishing Email Link Clicked,InitialAccess,T1566,0.86,104.21.114.36,WKSTN-0065,user032@corp.local,US,TruePositive
+10143,Token Theft via OAuth,InitialAccess,T1528,0.99,104.21.142.40,WKSTN-0065,user002@corp.local,US,TruePositive
+10143,New Admin Account Created,Persistence,T1136,0.94,177.67.28.59,WKSTN-0065,user032@corp.local,BR,TruePositive
+10144,Suspicious Scheduled Task,Persistence,T1053,0.59,185.107.32.99,WKSTN-0068,user038@corp.local,NL,BenignPositive
+10144,Email Rule Created for Forwarding,Collection,T1114,0.57,185.107.216.153,WKSTN-0043,user037@corp.local,NL,BenignPositive
+10144,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.56,185.107.81.203,WKSTN-0037,user031@corp.local,NL,BenignPositive
+10145,Data Exfiltration to External IP,Exfiltration,T1041,0.32,185.220.185.148,WKSTN-0037,user019@corp.local,RU,BenignPositive
+10145,Lateral Movement via SMB,LateralMovement,T1021,0.65,185.220.135.207,WKSTN-0037,user016@corp.local,RU,BenignPositive
+10146,Password Spray Attack Detected,CredentialAccess,T1110,0.97,185.220.185.148,WKSTN-0052,user014@corp.local,RU,TruePositive
+10146,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.88,185.220.150.213,WKSTN-0072,user010@corp.local,RU,TruePositive
+10146,Malware Detected on Endpoint,DefenseEvasion,T1027,0.97,185.220.235.138,WKSTN-0072,user014@corp.local,RU,TruePositive
+10146,C2 Beaconing Detected,CommandAndControl,T1071,0.77,185.220.150.213,WKSTN-0072,user014@corp.local,RU,TruePositive
+10146,Recon Port Scan from Internal Host,Discovery,T1046,0.75,185.220.235.138,WKSTN-0029,user014@corp.local,RU,TruePositive
+10146,Ransomware File Encryption,Impact,T1486,0.64,185.220.98.181,WKSTN-0036,user038@corp.local,RU,TruePositive
+10147,Brute Force on Login Page,CredentialAccess,T1110,0.72,177.67.28.59,WKSTN-0055,user024@corp.local,BR,TruePositive
+10147,Credential Dumping Attempt,CredentialAccess,T1003,0.94,177.67.108.234,WKSTN-0058,user006@corp.local,BR,TruePositive
+10148,Data Exfiltration to External IP,Exfiltration,T1041,0.28,185.220.193.21,WKSTN-0077,user009@corp.local,RU,BenignPositive
+10148,New Admin Account Created,Persistence,T1136,0.62,185.220.150.213,WKSTN-0009,user034@corp.local,RU,BenignPositive
+10149,Lateral Movement via SMB,LateralMovement,T1021,0.93,185.107.216.153,WKSTN-0039,user003@corp.local,NL,TruePositive
+10149,Recon Port Scan from Internal Host,Discovery,T1046,0.55,185.107.195.153,WKSTN-0054,user015@corp.local,NL,TruePositive
+10149,Data Exfiltration to External IP,Exfiltration,T1041,0.85,185.107.239.136,WKSTN-0054,user031@corp.local,NL,TruePositive
+10149,C2 Beaconing Detected,CommandAndControl,T1071,0.89,185.107.32.99,WKSTN-0054,user016@corp.local,NL,TruePositive
+10149,Credential Dumping Attempt,CredentialAccess,T1003,0.83,185.107.195.153,WKSTN-0034,user018@corp.local,NL,TruePositive
+10149,Malicious PowerShell Execution,Execution,T1059,0.81,185.107.195.153,WKSTN-0021,user002@corp.local,NL,TruePositive
+10150,Password Spray Attack Detected,CredentialAccess,T1110,0.78,101.32.35.12,WKSTN-0010,user023@corp.local,CN,TruePositive
+10150,Anomalous DNS Query Volume,Exfiltration,T1048,0.7,101.32.148.253,WKSTN-0070,user039@corp.local,CN,TruePositive
+10150,Malware Detected on Endpoint,DefenseEvasion,T1027,0.81,101.32.119.222,WKSTN-0021,user024@corp.local,CN,TruePositive
+10151,Suspicious Scheduled Task,Persistence,T1053,0.87,185.220.185.148,WKSTN-0071,user034@corp.local,RU,TruePositive
+10151,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.86,104.21.52.174,WKSTN-0040,user002@corp.local,US,TruePositive
+10151,Lateral Movement via SMB,LateralMovement,T1021,0.69,185.220.98.181,WKSTN-0063,user022@corp.local,RU,TruePositive
+10151,Phishing Email Link Clicked,InitialAccess,T1566,0.61,185.107.81.203,WKSTN-0063,user020@corp.local,NL,TruePositive
+10151,Credential Dumping Attempt,CredentialAccess,T1003,0.57,185.220.176.155,WKSTN-0056,user024@corp.local,RU,TruePositive
+10151,Malicious PowerShell Execution,Execution,T1059,0.66,185.220.185.148,WKSTN-0063,user031@corp.local,RU,TruePositive
+10151,Anomalous DNS Query Volume,Exfiltration,T1048,0.96,185.220.176.155,WKSTN-0063,user039@corp.local,RU,TruePositive
+10151,DLL Side-Loading Detected,DefenseEvasion,T1574,0.9,101.32.119.222,WKSTN-0065,user023@corp.local,CN,TruePositive
+10152,Malicious PowerShell Execution,Execution,T1059,0.54,185.220.135.207,WKSTN-0073,user035@corp.local,RU,BenignPositive
+10152,Phishing Email Link Clicked,InitialAccess,T1566,0.43,185.220.150.213,WKSTN-0024,user024@corp.local,RU,BenignPositive
+10152,Suspicious Sign-in Activity,InitialAccess,T1078,0.34,185.220.63.250,WKSTN-0066,user025@corp.local,RU,BenignPositive
+10152,DLL Side-Loading Detected,DefenseEvasion,T1574,0.3,185.220.176.155,WKSTN-0073,user030@corp.local,RU,BenignPositive
+10152,Credential Dumping Attempt,CredentialAccess,T1003,0.38,185.220.235.138,WKSTN-0011,user036@corp.local,RU,BenignPositive
+10152,Malware Detected on Endpoint,DefenseEvasion,T1027,0.52,185.220.235.138,WKSTN-0040,user030@corp.local,RU,BenignPositive
+10153,Malicious PowerShell Execution,Execution,T1059,0.73,91.66.166.216,WKSTN-0025,user006@corp.local,DE,TruePositive
+10153,Token Theft via OAuth,InitialAccess,T1528,0.64,91.66.87.137,WKSTN-0044,user028@corp.local,DE,TruePositive
+10153,Malware Detected on Endpoint,DefenseEvasion,T1027,0.82,177.67.234.37,WKSTN-0075,user028@corp.local,BR,TruePositive
+10153,Lateral Movement via SMB,LateralMovement,T1021,0.9,185.107.195.153,WKSTN-0019,user032@corp.local,NL,TruePositive
+10153,Suspicious Sign-in Activity,InitialAccess,T1078,0.77,185.220.135.207,WKSTN-0009,user028@corp.local,RU,TruePositive
+10153,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.89,91.66.138.254,WKSTN-0013,user028@corp.local,DE,TruePositive
+10153,Ransomware File Encryption,Impact,T1486,0.7,185.107.32.99,WKSTN-0025,user028@corp.local,NL,TruePositive
+10153,Data Exfiltration to External IP,Exfiltration,T1041,0.93,104.21.3.195,WKSTN-0041,user008@corp.local,US,TruePositive
+10154,Lateral Movement via SMB,LateralMovement,T1021,0.2,91.66.236.98,WKSTN-0015,user025@corp.local,DE,FalsePositive
+10154,Recon Port Scan from Internal Host,Discovery,T1046,0.02,91.66.166.216,WKSTN-0065,user036@corp.local,DE,FalsePositive
+10154,New Admin Account Created,Persistence,T1136,0.11,91.66.112.176,WKSTN-0037,user023@corp.local,DE,FalsePositive
+10154,Shadow Copy Deletion Detected,Impact,T1490,0.28,91.66.136.180,WKSTN-0045,user009@corp.local,DE,FalsePositive
+10154,Token Theft via OAuth,InitialAccess,T1528,0.12,91.66.138.254,WKSTN-0005,user025@corp.local,DE,FalsePositive
+10155,Ransomware File Encryption,Impact,T1486,0.06,91.66.36.156,WKSTN-0008,user020@corp.local,DE,FalsePositive
+10155,Shadow Copy Deletion Detected,Impact,T1490,0.2,91.66.136.180,WKSTN-0055,user030@corp.local,DE,FalsePositive
+10155,Email Rule Created for Forwarding,Collection,T1114,0.13,91.66.136.180,WKSTN-0041,user031@corp.local,DE,FalsePositive
+10155,New Admin Account Created,Persistence,T1136,0.24,91.66.36.156,WKSTN-0008,user032@corp.local,DE,FalsePositive
+10156,Shadow Copy Deletion Detected,Impact,T1490,0.67,91.66.36.156,WKSTN-0022,user035@corp.local,DE,TruePositive
+10156,New Admin Account Created,Persistence,T1136,0.59,91.66.112.176,WKSTN-0075,user006@corp.local,DE,TruePositive
+10156,Malware Detected on Endpoint,DefenseEvasion,T1027,0.71,91.66.36.156,WKSTN-0027,user034@corp.local,DE,TruePositive
+10156,Suspicious Scheduled Task,Persistence,T1053,0.74,91.66.236.98,WKSTN-0026,user022@corp.local,DE,TruePositive
+10157,Recon Port Scan from Internal Host,Discovery,T1046,0.36,177.67.234.37,WKSTN-0060,user014@corp.local,BR,BenignPositive
+10157,Lateral Movement via SMB,LateralMovement,T1021,0.43,177.67.28.59,WKSTN-0059,user034@corp.local,BR,BenignPositive
+10157,Suspicious Sign-in Activity,InitialAccess,T1078,0.5,177.67.108.234,WKSTN-0009,user028@corp.local,BR,BenignPositive
+10157,DLL Side-Loading Detected,DefenseEvasion,T1574,0.52,177.67.108.234,WKSTN-0033,user019@corp.local,BR,BenignPositive
+10158,C2 Beaconing Detected,CommandAndControl,T1071,0.42,91.66.166.216,WKSTN-0056,user032@corp.local,DE,BenignPositive
+10158,Credential Dumping Attempt,CredentialAccess,T1003,0.35,91.66.87.137,WKSTN-0015,user018@corp.local,DE,BenignPositive
+10158,Suspicious Sign-in Activity,InitialAccess,T1078,0.56,91.66.87.137,WKSTN-0063,user003@corp.local,DE,BenignPositive
+10159,Suspicious Scheduled Task,Persistence,T1053,0.81,185.107.32.99,WKSTN-0009,user009@corp.local,NL,TruePositive
+10159,Malware Detected on Endpoint,DefenseEvasion,T1027,0.66,185.107.195.153,WKSTN-0068,user038@corp.local,NL,TruePositive
+10160,Email Rule Created for Forwarding,Collection,T1114,0.63,185.220.22.187,WKSTN-0043,user014@corp.local,RU,TruePositive
+10160,Brute Force on Login Page,CredentialAccess,T1110,0.79,185.220.193.21,WKSTN-0063,user021@corp.local,RU,TruePositive
+10161,C2 Beaconing Detected,CommandAndControl,T1071,0.72,104.21.140.63,WKSTN-0036,user016@corp.local,US,TruePositive
+10161,Malware Detected on Endpoint,DefenseEvasion,T1027,0.55,104.21.52.174,WKSTN-0050,user016@corp.local,US,TruePositive
+10161,Token Theft via OAuth,InitialAccess,T1528,0.83,101.32.119.222,WKSTN-0057,user016@corp.local,CN,TruePositive
+10161,Email Rule Created for Forwarding,Collection,T1114,0.97,104.21.13.144,WKSTN-0053,user032@corp.local,US,TruePositive
+10161,New Admin Account Created,Persistence,T1136,0.88,104.21.13.144,WKSTN-0071,user023@corp.local,US,TruePositive
+10161,Suspicious Sign-in Activity,InitialAccess,T1078,0.64,104.21.216.9,WKSTN-0036,user009@corp.local,US,TruePositive
+10161,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.91,101.32.40.219,WKSTN-0053,user009@corp.local,CN,TruePositive
+10162,Email Rule Created for Forwarding,Collection,T1114,0.65,91.66.138.254,WKSTN-0074,user017@corp.local,DE,TruePositive
+10162,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.87,91.66.125.42,WKSTN-0023,user030@corp.local,DE,TruePositive
+10162,New Admin Account Created,Persistence,T1136,0.59,91.66.112.176,WKSTN-0023,user039@corp.local,DE,TruePositive
+10162,Credential Dumping Attempt,CredentialAccess,T1003,0.92,91.66.36.156,WKSTN-0059,user017@corp.local,DE,TruePositive
+10163,Token Theft via OAuth,InitialAccess,T1528,0.91,104.21.101.184,WKSTN-0053,user013@corp.local,US,TruePositive
+10163,Brute Force on Login Page,CredentialAccess,T1110,0.59,104.21.111.60,WKSTN-0059,user016@corp.local,US,TruePositive
+10163,C2 Beaconing Detected,CommandAndControl,T1071,0.67,104.21.142.208,WKSTN-0077,user025@corp.local,US,TruePositive
+10163,Suspicious Scheduled Task,Persistence,T1053,0.87,101.32.186.42,WKSTN-0077,user039@corp.local,CN,TruePositive
+10163,Credential Dumping Attempt,CredentialAccess,T1003,0.61,49.36.252.24,WKSTN-0048,user018@corp.local,IN,TruePositive
+10164,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.77,104.21.44.152,WKSTN-0017,user033@corp.local,US,TruePositive
+10164,Data Exfiltration to External IP,Exfiltration,T1041,0.83,104.21.229.151,WKSTN-0034,user019@corp.local,US,TruePositive
+10164,C2 Beaconing Detected,CommandAndControl,T1071,0.88,104.21.142.40,WKSTN-0041,user033@corp.local,US,TruePositive
+10164,Malicious PowerShell Execution,Execution,T1059,0.65,104.21.81.179,WKSTN-0064,user033@corp.local,US,TruePositive
+10164,Shadow Copy Deletion Detected,Impact,T1490,0.95,104.21.216.9,WKSTN-0064,user028@corp.local,US,TruePositive
+10164,Malware Detected on Endpoint,DefenseEvasion,T1027,0.6,104.21.229.151,WKSTN-0064,user036@corp.local,US,TruePositive
+10165,Lateral Movement via SMB,LateralMovement,T1021,0.95,185.107.32.99,WKSTN-0013,user016@corp.local,NL,TruePositive
+10165,Shadow Copy Deletion Detected,Impact,T1490,0.93,185.107.239.136,WKSTN-0014,user014@corp.local,NL,TruePositive
+10165,DLL Side-Loading Detected,DefenseEvasion,T1574,0.85,49.36.24.221,WKSTN-0077,user014@corp.local,IN,TruePositive
+10165,Anomalous DNS Query Volume,Exfiltration,T1048,0.61,185.107.32.99,WKSTN-0073,user014@corp.local,NL,TruePositive
+10165,Credential Dumping Attempt,CredentialAccess,T1003,0.66,104.21.114.36,WKSTN-0052,user039@corp.local,US,TruePositive
+10165,New Admin Account Created,Persistence,T1136,0.6,185.220.135.207,WKSTN-0020,user014@corp.local,RU,TruePositive
+10165,Suspicious Sign-in Activity,InitialAccess,T1078,0.85,185.107.216.153,WKSTN-0037,user039@corp.local,NL,TruePositive
+10166,Anomalous DNS Query Volume,Exfiltration,T1048,0.85,101.32.142.117,WKSTN-0060,user025@corp.local,CN,TruePositive
+10166,Email Rule Created for Forwarding,Collection,T1114,0.76,101.32.186.42,WKSTN-0061,user034@corp.local,CN,TruePositive
+10166,Suspicious Scheduled Task,Persistence,T1053,0.96,101.32.119.222,WKSTN-0061,user025@corp.local,CN,TruePositive
+10166,Malicious PowerShell Execution,Execution,T1059,0.58,101.32.189.91,WKSTN-0071,user025@corp.local,CN,TruePositive
+10166,Recon Port Scan from Internal Host,Discovery,T1046,0.85,101.32.116.198,WKSTN-0061,user027@corp.local,CN,TruePositive
+10166,Brute Force on Login Page,CredentialAccess,T1110,0.78,101.32.51.98,WKSTN-0061,user025@corp.local,CN,TruePositive
+10166,Lateral Movement via SMB,LateralMovement,T1021,0.74,101.32.148.253,WKSTN-0061,user026@corp.local,CN,TruePositive
+10166,New Admin Account Created,Persistence,T1136,0.83,101.32.51.98,WKSTN-0058,user030@corp.local,CN,TruePositive
+10167,Lateral Movement via SMB,LateralMovement,T1021,0.85,101.32.35.12,WKSTN-0028,user012@corp.local,CN,TruePositive
+10167,Malicious PowerShell Execution,Execution,T1059,0.71,101.32.107.172,WKSTN-0079,user020@corp.local,CN,TruePositive
+10167,Anomalous DNS Query Volume,Exfiltration,T1048,0.64,101.32.119.222,WKSTN-0028,user012@corp.local,CN,TruePositive
+10167,Phishing Email Link Clicked,InitialAccess,T1566,0.84,101.32.40.219,WKSTN-0019,user014@corp.local,CN,TruePositive
+10168,New Admin Account Created,Persistence,T1136,0.56,185.107.81.203,WKSTN-0061,user029@corp.local,NL,TruePositive
+10168,Data Exfiltration to External IP,Exfiltration,T1041,0.57,185.107.81.203,WKSTN-0051,user013@corp.local,NL,TruePositive
+10168,C2 Beaconing Detected,CommandAndControl,T1071,0.88,185.107.239.136,WKSTN-0064,user028@corp.local,NL,TruePositive
+10168,Token Theft via OAuth,InitialAccess,T1528,0.88,185.107.56.40,WKSTN-0076,user013@corp.local,NL,TruePositive
+10168,Suspicious Scheduled Task,Persistence,T1053,0.81,185.107.81.203,WKSTN-0012,user034@corp.local,NL,TruePositive
+10169,Token Theft via OAuth,InitialAccess,T1528,0.65,104.21.216.88,WKSTN-0015,user031@corp.local,US,TruePositive
+10169,Malware Detected on Endpoint,DefenseEvasion,T1027,0.87,104.21.81.179,WKSTN-0015,user031@corp.local,US,TruePositive
+10169,Data Exfiltration to External IP,Exfiltration,T1041,0.85,104.21.216.9,WKSTN-0012,user019@corp.local,US,TruePositive
+10169,Suspicious Scheduled Task,Persistence,T1053,0.69,49.36.24.221,WKSTN-0064,user031@corp.local,IN,TruePositive
+10169,Suspicious Sign-in Activity,InitialAccess,T1078,0.92,185.220.63.250,WKSTN-0023,user023@corp.local,RU,TruePositive
+10169,Malicious PowerShell Execution,Execution,T1059,0.8,104.21.214.57,WKSTN-0016,user031@corp.local,US,TruePositive
+10170,Password Spray Attack Detected,CredentialAccess,T1110,0.34,101.32.186.42,WKSTN-0015,user030@corp.local,CN,FalsePositive
+10170,Recon Port Scan from Internal Host,Discovery,T1046,0.18,101.32.107.172,WKSTN-0006,user007@corp.local,CN,FalsePositive
+10170,Anomalous DNS Query Volume,Exfiltration,T1048,0.1,101.32.40.219,WKSTN-0046,user024@corp.local,CN,FalsePositive
+10170,C2 Beaconing Detected,CommandAndControl,T1071,0.29,101.32.116.198,WKSTN-0043,user010@corp.local,CN,FalsePositive
+10170,Phishing Email Link Clicked,InitialAccess,T1566,0.09,101.32.186.42,WKSTN-0001,user027@corp.local,CN,FalsePositive
+10171,DLL Side-Loading Detected,DefenseEvasion,T1574,0.05,91.66.87.137,WKSTN-0030,user034@corp.local,DE,FalsePositive
+10171,Lateral Movement via SMB,LateralMovement,T1021,0.28,91.66.112.176,WKSTN-0067,user030@corp.local,DE,FalsePositive
+10171,Malicious PowerShell Execution,Execution,T1059,0.33,91.66.166.216,WKSTN-0067,user010@corp.local,DE,FalsePositive
+10171,Anomalous DNS Query Volume,Exfiltration,T1048,0.15,91.66.138.254,WKSTN-0022,user026@corp.local,DE,FalsePositive
+10171,Malware Detected on Endpoint,DefenseEvasion,T1027,0.22,91.66.87.137,WKSTN-0037,user037@corp.local,DE,FalsePositive
+10171,Token Theft via OAuth,InitialAccess,T1528,0.31,91.66.112.176,WKSTN-0071,user026@corp.local,DE,FalsePositive
+10171,Brute Force on Login Page,CredentialAccess,T1110,0.21,91.66.138.254,WKSTN-0068,user001@corp.local,DE,FalsePositive
+10171,Credential Dumping Attempt,CredentialAccess,T1003,0.24,91.66.166.216,WKSTN-0057,user014@corp.local,DE,FalsePositive
+10172,Password Spray Attack Detected,CredentialAccess,T1110,0.56,185.107.195.153,WKSTN-0021,user034@corp.local,NL,TruePositive
+10172,Recon Port Scan from Internal Host,Discovery,T1046,0.88,185.107.195.153,WKSTN-0039,user020@corp.local,NL,TruePositive
+10172,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.71,185.107.239.136,WKSTN-0065,user020@corp.local,NL,TruePositive
+10172,Brute Force on Login Page,CredentialAccess,T1110,0.7,185.107.32.99,WKSTN-0059,user020@corp.local,NL,TruePositive
+10172,C2 Beaconing Detected,CommandAndControl,T1071,0.71,185.107.195.153,WKSTN-0030,user035@corp.local,NL,TruePositive
+10172,Anomalous DNS Query Volume,Exfiltration,T1048,0.6,185.107.239.136,WKSTN-0032,user020@corp.local,NL,TruePositive
+10172,Data Exfiltration to External IP,Exfiltration,T1041,0.74,185.107.216.153,WKSTN-0011,user020@corp.local,NL,TruePositive
+10172,Token Theft via OAuth,InitialAccess,T1528,0.65,185.107.56.40,WKSTN-0061,user020@corp.local,NL,TruePositive
+10173,Email Rule Created for Forwarding,Collection,T1114,0.65,101.32.119.222,WKSTN-0055,user038@corp.local,CN,BenignPositive
+10173,Recon Port Scan from Internal Host,Discovery,T1046,0.3,101.32.142.117,WKSTN-0052,user011@corp.local,CN,BenignPositive
+10174,DLL Side-Loading Detected,DefenseEvasion,T1574,0.29,91.66.138.254,WKSTN-0053,user008@corp.local,DE,BenignPositive
+10174,Phishing Email Link Clicked,InitialAccess,T1566,0.4,91.66.236.98,WKSTN-0016,user003@corp.local,DE,BenignPositive
+10174,Credential Dumping Attempt,CredentialAccess,T1003,0.31,91.66.236.98,WKSTN-0066,user032@corp.local,DE,BenignPositive
+10174,Data Exfiltration to External IP,Exfiltration,T1041,0.61,91.66.112.176,WKSTN-0040,user004@corp.local,DE,BenignPositive
+10174,Token Theft via OAuth,InitialAccess,T1528,0.39,91.66.166.216,WKSTN-0066,user001@corp.local,DE,BenignPositive
+10174,Suspicious Sign-in Activity,InitialAccess,T1078,0.43,91.66.112.176,WKSTN-0073,user031@corp.local,DE,BenignPositive
+10174,Malware Detected on Endpoint,DefenseEvasion,T1027,0.31,91.66.166.216,WKSTN-0066,user039@corp.local,DE,BenignPositive
+10175,C2 Beaconing Detected,CommandAndControl,T1071,0.3,91.66.136.180,WKSTN-0012,user029@corp.local,DE,FalsePositive
+10175,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.03,91.66.236.98,WKSTN-0072,user036@corp.local,DE,FalsePositive
+10175,Malicious PowerShell Execution,Execution,T1059,0.04,91.66.125.42,WKSTN-0003,user031@corp.local,DE,FalsePositive
+10175,Suspicious Scheduled Task,Persistence,T1053,0.29,91.66.136.180,WKSTN-0032,user018@corp.local,DE,FalsePositive
+10175,Brute Force on Login Page,CredentialAccess,T1110,0.11,91.66.166.216,WKSTN-0078,user006@corp.local,DE,FalsePositive
+10175,Phishing Email Link Clicked,InitialAccess,T1566,0.15,91.66.166.216,WKSTN-0024,user002@corp.local,DE,FalsePositive
+10175,Credential Dumping Attempt,CredentialAccess,T1003,0.04,91.66.138.254,WKSTN-0058,user025@corp.local,DE,FalsePositive
+10176,C2 Beaconing Detected,CommandAndControl,T1071,0.87,177.67.28.59,WKSTN-0012,user021@corp.local,BR,TruePositive
+10176,New Admin Account Created,Persistence,T1136,0.57,185.220.193.21,WKSTN-0016,user017@corp.local,RU,TruePositive
+10177,Ransomware File Encryption,Impact,T1486,0.11,185.107.32.99,WKSTN-0076,user008@corp.local,NL,FalsePositive
+10177,Token Theft via OAuth,InitialAccess,T1528,0.22,185.107.56.40,WKSTN-0076,user031@corp.local,NL,FalsePositive
+10177,DLL Side-Loading Detected,DefenseEvasion,T1574,0.27,185.107.195.153,WKSTN-0032,user038@corp.local,NL,FalsePositive
+10178,DLL Side-Loading Detected,DefenseEvasion,T1574,0.76,185.107.195.153,WKSTN-0011,user029@corp.local,NL,TruePositive
+10178,Credential Dumping Attempt,CredentialAccess,T1003,0.82,185.220.49.92,WKSTN-0035,user029@corp.local,RU,TruePositive
+10178,C2 Beaconing Detected,CommandAndControl,T1071,0.62,101.32.40.219,WKSTN-0011,user033@corp.local,CN,TruePositive
+10178,Malware Detected on Endpoint,DefenseEvasion,T1027,0.64,91.66.36.156,WKSTN-0056,user036@corp.local,DE,TruePositive
+10178,Lateral Movement via SMB,LateralMovement,T1021,0.85,185.107.216.153,WKSTN-0011,user029@corp.local,NL,TruePositive
+10178,Brute Force on Login Page,CredentialAccess,T1110,0.82,177.67.161.55,WKSTN-0001,user029@corp.local,BR,TruePositive
+10178,Phishing Email Link Clicked,InitialAccess,T1566,0.59,185.107.32.99,WKSTN-0069,user032@corp.local,NL,TruePositive
+10179,Suspicious Sign-in Activity,InitialAccess,T1078,0.13,49.36.134.192,WKSTN-0069,user001@corp.local,IN,FalsePositive
+10179,Data Exfiltration to External IP,Exfiltration,T1041,0.24,49.36.135.36,WKSTN-0036,user015@corp.local,IN,FalsePositive
+10179,Phishing Email Link Clicked,InitialAccess,T1566,0.28,49.36.219.230,WKSTN-0039,user006@corp.local,IN,FalsePositive
+10179,Malware Detected on Endpoint,DefenseEvasion,T1027,0.17,49.36.24.221,WKSTN-0069,user024@corp.local,IN,FalsePositive
+10179,Brute Force on Login Page,CredentialAccess,T1110,0.04,49.36.135.36,WKSTN-0051,user013@corp.local,IN,FalsePositive
+10179,Suspicious Scheduled Task,Persistence,T1053,0.24,49.36.24.221,WKSTN-0073,user011@corp.local,IN,FalsePositive
+10179,New Admin Account Created,Persistence,T1136,0.02,49.36.126.191,WKSTN-0069,user038@corp.local,IN,FalsePositive
+10180,Anomalous DNS Query Volume,Exfiltration,T1048,0.59,177.67.28.59,WKSTN-0007,user028@corp.local,BR,BenignPositive
+10180,Credential Dumping Attempt,CredentialAccess,T1003,0.46,177.67.255.102,WKSTN-0067,user018@corp.local,BR,BenignPositive
+10180,Suspicious Sign-in Activity,InitialAccess,T1078,0.62,177.67.28.59,WKSTN-0067,user015@corp.local,BR,BenignPositive
+10180,Shadow Copy Deletion Detected,Impact,T1490,0.28,177.67.161.55,WKSTN-0043,user001@corp.local,BR,BenignPositive
+10181,Ransomware File Encryption,Impact,T1486,0.91,185.107.56.40,WKSTN-0076,user028@corp.local,NL,TruePositive
+10181,Credential Dumping Attempt,CredentialAccess,T1003,0.91,91.66.125.42,WKSTN-0067,user004@corp.local,DE,TruePositive
+10181,Lateral Movement via SMB,LateralMovement,T1021,0.99,185.107.56.40,WKSTN-0010,user038@corp.local,NL,TruePositive
+10181,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.57,49.36.126.191,WKSTN-0057,user004@corp.local,IN,TruePositive
+10181,New Admin Account Created,Persistence,T1136,0.59,49.36.135.36,WKSTN-0052,user019@corp.local,IN,TruePositive
+10181,Password Spray Attack Detected,CredentialAccess,T1110,0.95,177.67.28.59,WKSTN-0055,user028@corp.local,BR,TruePositive
+10182,DLL Side-Loading Detected,DefenseEvasion,T1574,0.84,104.21.172.27,WKSTN-0017,user013@corp.local,US,TruePositive
+10182,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.91,185.107.195.153,WKSTN-0059,user002@corp.local,NL,TruePositive
+10182,Credential Dumping Attempt,CredentialAccess,T1003,0.62,177.67.161.55,WKSTN-0019,user002@corp.local,BR,TruePositive
+10182,Phishing Email Link Clicked,InitialAccess,T1566,0.78,91.66.136.180,WKSTN-0059,user010@corp.local,DE,TruePositive
+10182,Shadow Copy Deletion Detected,Impact,T1490,0.9,104.21.3.195,WKSTN-0026,user002@corp.local,US,TruePositive
+10182,Suspicious Sign-in Activity,InitialAccess,T1078,0.98,104.21.81.179,WKSTN-0073,user022@corp.local,US,TruePositive
+10183,Token Theft via OAuth,InitialAccess,T1528,0.91,101.32.40.219,WKSTN-0043,user030@corp.local,CN,TruePositive
+10183,Ransomware File Encryption,Impact,T1486,0.55,101.32.142.117,WKSTN-0047,user030@corp.local,CN,TruePositive
+10183,Suspicious Sign-in Activity,InitialAccess,T1078,0.64,101.32.189.91,WKSTN-0006,user030@corp.local,CN,TruePositive
+10183,Email Rule Created for Forwarding,Collection,T1114,0.65,101.32.35.12,WKSTN-0006,user030@corp.local,CN,TruePositive
+10183,DLL Side-Loading Detected,DefenseEvasion,T1574,0.63,101.32.189.91,WKSTN-0006,user030@corp.local,CN,TruePositive
+10183,Shadow Copy Deletion Detected,Impact,T1490,0.7,101.32.148.253,WKSTN-0015,user030@corp.local,CN,TruePositive
+10184,DLL Side-Loading Detected,DefenseEvasion,T1574,0.69,101.32.148.253,WKSTN-0048,user013@corp.local,CN,TruePositive
+10184,Suspicious Scheduled Task,Persistence,T1053,0.79,101.32.35.12,WKSTN-0022,user038@corp.local,CN,TruePositive
+10184,Malicious PowerShell Execution,Execution,T1059,0.94,101.32.51.98,WKSTN-0036,user024@corp.local,CN,TruePositive
+10185,Credential Dumping Attempt,CredentialAccess,T1003,0.53,177.67.234.37,WKSTN-0042,user034@corp.local,BR,BenignPositive
+10185,Malicious PowerShell Execution,Execution,T1059,0.41,177.67.234.37,WKSTN-0063,user031@corp.local,BR,BenignPositive
+10185,Token Theft via OAuth,InitialAccess,T1528,0.33,177.67.28.59,WKSTN-0063,user014@corp.local,BR,BenignPositive
+10185,Email Rule Created for Forwarding,Collection,T1114,0.48,177.67.255.102,WKSTN-0049,user014@corp.local,BR,BenignPositive
+10185,Lateral Movement via SMB,LateralMovement,T1021,0.55,177.67.108.234,WKSTN-0063,user036@corp.local,BR,BenignPositive
+10185,Anomalous DNS Query Volume,Exfiltration,T1048,0.45,177.67.161.55,WKSTN-0060,user015@corp.local,BR,BenignPositive
+10185,Shadow Copy Deletion Detected,Impact,T1490,0.57,177.67.234.37,WKSTN-0048,user030@corp.local,BR,BenignPositive
+10185,Brute Force on Login Page,CredentialAccess,T1110,0.34,177.67.255.102,WKSTN-0063,user002@corp.local,BR,BenignPositive
+10186,New Admin Account Created,Persistence,T1136,0.07,104.21.114.36,WKSTN-0011,user024@corp.local,US,FalsePositive
+10186,DLL Side-Loading Detected,DefenseEvasion,T1574,0.07,104.21.13.144,WKSTN-0036,user020@corp.local,US,FalsePositive
+10186,Email Rule Created for Forwarding,Collection,T1114,0.1,104.21.110.246,WKSTN-0011,user017@corp.local,US,FalsePositive
+10186,Malicious PowerShell Execution,Execution,T1059,0.17,104.21.142.208,WKSTN-0002,user026@corp.local,US,FalsePositive
+10186,Anomalous DNS Query Volume,Exfiltration,T1048,0.26,104.21.142.208,WKSTN-0011,user015@corp.local,US,FalsePositive
+10186,Data Exfiltration to External IP,Exfiltration,T1041,0.25,104.21.142.40,WKSTN-0060,user038@corp.local,US,FalsePositive
+10186,Phishing Email Link Clicked,InitialAccess,T1566,0.27,104.21.114.36,WKSTN-0055,user021@corp.local,US,FalsePositive
+10187,Malware Detected on Endpoint,DefenseEvasion,T1027,0.89,91.66.138.254,WKSTN-0052,user036@corp.local,DE,TruePositive
+10187,C2 Beaconing Detected,CommandAndControl,T1071,0.98,104.21.172.27,WKSTN-0004,user009@corp.local,US,TruePositive
+10187,Email Rule Created for Forwarding,Collection,T1114,0.79,91.66.112.176,WKSTN-0009,user014@corp.local,DE,TruePositive
+10187,New Admin Account Created,Persistence,T1136,0.8,177.67.108.234,WKSTN-0004,user036@corp.local,BR,TruePositive
+10187,Suspicious Sign-in Activity,InitialAccess,T1078,0.65,185.220.176.155,WKSTN-0004,user025@corp.local,RU,TruePositive
+10187,Ransomware File Encryption,Impact,T1486,0.73,49.36.135.36,WKSTN-0053,user036@corp.local,IN,TruePositive
+10187,Brute Force on Login Page,CredentialAccess,T1110,0.61,185.107.56.40,WKSTN-0027,user036@corp.local,NL,TruePositive
+10188,Shadow Copy Deletion Detected,Impact,T1490,0.55,101.32.189.91,WKSTN-0021,user030@corp.local,CN,TruePositive
+10188,Email Rule Created for Forwarding,Collection,T1114,0.7,101.32.116.198,WKSTN-0068,user039@corp.local,CN,TruePositive
+10188,New Admin Account Created,Persistence,T1136,0.59,101.32.186.42,WKSTN-0021,user031@corp.local,CN,TruePositive
+10189,Brute Force on Login Page,CredentialAccess,T1110,0.24,91.66.166.216,WKSTN-0024,user025@corp.local,DE,FalsePositive
+10189,Lateral Movement via SMB,LateralMovement,T1021,0.1,91.66.136.180,WKSTN-0021,user016@corp.local,DE,FalsePositive
+10189,Suspicious Scheduled Task,Persistence,T1053,0.35,91.66.36.156,WKSTN-0053,user014@corp.local,DE,FalsePositive
+10189,Ransomware File Encryption,Impact,T1486,0.27,91.66.138.254,WKSTN-0065,user005@corp.local,DE,FalsePositive
+10189,Email Rule Created for Forwarding,Collection,T1114,0.18,91.66.166.216,WKSTN-0039,user011@corp.local,DE,FalsePositive
+10189,Data Exfiltration to External IP,Exfiltration,T1041,0.3,91.66.36.156,WKSTN-0052,user030@corp.local,DE,FalsePositive
+10189,New Admin Account Created,Persistence,T1136,0.32,91.66.136.180,WKSTN-0039,user017@corp.local,DE,FalsePositive
+10190,Recon Port Scan from Internal Host,Discovery,T1046,0.6,49.36.134.192,WKSTN-0011,user005@corp.local,IN,TruePositive
+10190,Ransomware File Encryption,Impact,T1486,0.85,49.36.252.24,WKSTN-0002,user005@corp.local,IN,TruePositive
+10190,Data Exfiltration to External IP,Exfiltration,T1041,0.65,49.36.112.36,WKSTN-0069,user005@corp.local,IN,TruePositive
+10190,C2 Beaconing Detected,CommandAndControl,T1071,0.82,49.36.126.191,WKSTN-0007,user005@corp.local,IN,TruePositive
+10191,Ransomware File Encryption,Impact,T1486,0.38,185.107.56.40,WKSTN-0002,user002@corp.local,NL,BenignPositive
+10191,Malware Detected on Endpoint,DefenseEvasion,T1027,0.54,185.107.81.203,WKSTN-0022,user007@corp.local,NL,BenignPositive
+10192,Remote Desktop Login from New Country,LateralMovement,"T1021,T1078",0.04,91.66.125.42,WKSTN-0055,user035@corp.local,DE,FalsePositive
+10192,Shadow Copy Deletion Detected,Impact,T1490,0.14,91.66.138.254,WKSTN-0014,user021@corp.local,DE,FalsePositive
+10193,Shadow Copy Deletion Detected,Impact,T1490,0.87,104.21.101.184,WKSTN-0014,user032@corp.local,US,TruePositive
+10193,Malware Detected on Endpoint,DefenseEvasion,T1027,0.7,104.21.216.9,WKSTN-0036,user005@corp.local,US,TruePositive
+10193,Password Spray Attack Detected,CredentialAccess,T1110,0.99,104.21.44.152,WKSTN-0041,user005@corp.local,US,TruePositive
+10193,Malicious PowerShell Execution,Execution,T1059,0.75,104.21.114.36,WKSTN-0075,user005@corp.local,US,TruePositive
+10194,Suspicious Sign-in Activity,InitialAccess,T1078,0.64,49.36.126.191,WKSTN-0038,user001@corp.local,IN,TruePositive
+10194,Phishing Email Link Clicked,InitialAccess,T1566,0.88,49.36.135.36,WKSTN-0057,user001@corp.local,IN,TruePositive
+10194,New Admin Account Created,Persistence,T1136,0.78,49.36.204.93,WKSTN-0006,user001@corp.local,IN,TruePositive
+10194,Ransomware File Encryption,Impact,T1486,0.66,49.36.135.36,WKSTN-0044,user001@corp.local,IN,TruePositive
+10194,Suspicious Scheduled Task,Persistence,T1053,0.78,49.36.219.230,WKSTN-0049,user015@corp.local,IN,TruePositive
+10194,Brute Force on Login Page,CredentialAccess,T1110,0.57,49.36.135.36,WKSTN-0025,user001@corp.local,IN,TruePositive
+10195,Ransomware File Encryption,Impact,T1486,0.74,185.220.235.138,WKSTN-0027,user036@corp.local,RU,TruePositive
+10195,DLL Side-Loading Detected,DefenseEvasion,T1574,0.9,49.36.24.221,WKSTN-0027,user013@corp.local,IN,TruePositive
+10195,Malicious PowerShell Execution,Execution,T1059,0.89,101.32.186.42,WKSTN-0056,user036@corp.local,CN,TruePositive
+10196,Brute Force on Login Page,CredentialAccess,T1110,0.2,185.107.32.99,WKSTN-0049,user020@corp.local,NL,FalsePositive
+10196,Suspicious Scheduled Task,Persistence,T1053,0.05,185.107.216.153,WKSTN-0026,user009@corp.local,NL,FalsePositive
+10196,Malicious PowerShell Execution,Execution,T1059,0.17,185.107.56.40,WKSTN-0048,user033@corp.local,NL,FalsePositive
+10196,New Admin Account Created,Persistence,T1136,0.22,185.107.239.136,WKSTN-0040,user024@corp.local,NL,FalsePositive
+10196,C2 Beaconing Detected,CommandAndControl,T1071,0.13,185.107.32.99,WKSTN-0016,user003@corp.local,NL,FalsePositive
+10196,Anomalous DNS Query Volume,Exfiltration,T1048,0.18,185.107.81.203,WKSTN-0045,user028@corp.local,NL,FalsePositive
+10196,Malware Detected on Endpoint,DefenseEvasion,T1027,0.26,185.107.239.136,WKSTN-0055,user004@corp.local,NL,FalsePositive
+10196,Recon Port Scan from Internal Host,Discovery,T1046,0.24,185.107.56.40,WKSTN-0004,user024@corp.local,NL,FalsePositive
+10197,Ransomware File Encryption,Impact,T1486,0.94,185.220.193.21,WKSTN-0025,user006@corp.local,RU,TruePositive
+10197,Email Rule Created for Forwarding,Collection,T1114,0.6,91.66.112.176,WKSTN-0012,user027@corp.local,DE,TruePositive
+10197,Lateral Movement via SMB,LateralMovement,T1021,0.99,185.220.235.138,WKSTN-0001,user026@corp.local,RU,TruePositive
+10197,Suspicious Sign-in Activity,InitialAccess,T1078,0.63,104.21.3.195,WKSTN-0022,user019@corp.local,US,TruePositive
+10197,Phishing Email Link Clicked,InitialAccess,T1566,0.63,101.32.189.91,WKSTN-0028,user029@corp.local,CN,TruePositive
+10197,Brute Force on Login Page,CredentialAccess,T1110,0.75,185.220.22.187,WKSTN-0053,user010@corp.local,RU,TruePositive
+10197,Password Spray Attack Detected,CredentialAccess,T1110,0.61,185.220.135.207,WKSTN-0033,user010@corp.local,RU,TruePositive
+10198,Suspicious Sign-in Activity,InitialAccess,T1078,0.79,101.32.107.172,WKSTN-0013,user003@corp.local,CN,TruePositive
+10198,Password Spray Attack Detected,CredentialAccess,T1110,0.74,101.32.119.222,WKSTN-0078,user031@corp.local,CN,TruePositive
+10199,Ransomware File Encryption,Impact,T1486,0.43,49.36.112.36,WKSTN-0001,user022@corp.local,IN,BenignPositive
+10199,Malware Detected on Endpoint,DefenseEvasion,T1027,0.36,49.36.134.192,WKSTN-0068,user002@corp.local,IN,BenignPositive
+10199,Brute Force on Login Page,CredentialAccess,T1110,0.46,49.36.112.36,WKSTN-0061,user029@corp.local,IN,BenignPositive
+10199,Recon Port Scan from Internal Host,Discovery,T1046,0.39,49.36.135.36,WKSTN-0041,user021@corp.local,IN,BenignPositive
+10200,Ransomware File Encryption,Impact,T1486,0.64,185.107.216.153,WKSTN-0061,user028@corp.local,NL,BenignPositive
+10200,Token Theft via OAuth,InitialAccess,T1528,0.33,185.107.56.40,WKSTN-0057,user025@corp.local,NL,BenignPositive
