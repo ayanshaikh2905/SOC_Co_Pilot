@@ -6,7 +6,7 @@ export default function SimulationControls() {
     const triggerSimulation = async (scenario) => {
         setLoading(true);
         try {
-            const res = await fetch(`/api/incidents/simulate/${scenario}`, { method: 'POST' });
+            const res = await fetch(`/incidents/simulate/${scenario}`, { method: 'POST' });
             if (!res.ok) console.error("Failed to trigger simulation");
         } catch (e) {
             console.error(e);

@@ -6,7 +6,7 @@ Unit tests for engine/correlator.py.
 
 import pytest
 from data.schema import Alert
-from engine.correlator import correlate_alerts
+from siem.correlator import correlate_alerts
 
 
 def make_alert(**kwargs) -> Alert:

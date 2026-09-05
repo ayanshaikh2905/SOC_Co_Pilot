@@ -3,11 +3,18 @@ import { useParams, useNavigate } from 'react-router-dom'
 import CopilotChat from '../components/CopilotChat'
 import IncidentTimeline from '../components/IncidentTimeline'
 import EntityGraph from '../components/EntityGraph'
+import AgentStatusPanel from '../components/AgentStatusPanel'
+import ThreatHuntingPanel from '../components/ThreatHuntingPanel'
+import ShapPanel from '../components/ShapPanel'
+import { useWebSocket } from '../hooks/useWebSocket'
 import { ChevronLeft, Info, AlertOctagon, Activity, Cpu, ShieldCheck, Maximize2, Minimize2 } from 'lucide-react'
 
 export default function IncidentDetail() {
     const { incidentId } = useParams()
     const navigate = useNavigate()
+    const { getAgentStatuses } = useWebSocket()
+    const wsAgentStatuses = getAgentStatuses(parseInt(incidentId))
+
     const [incident, setIncident] = useState(null)
     const [loading, setLoading] = useState(true)
     const [error, setError] = useState(null)
@@ -129,6 +136,15 @@ export default function IncidentDetail() {
                         </div>
                         <EntityGraph incidentId={incident.IncidentId} alerts={incident.alerts} />
                     </div>
+
+                    {/* Agent Status Panel */}
+                    <AgentStatusPanel incidentId={parseInt(incidentId)} wsAgentStatuses={wsAgentStatuses} />
+
+                    {/* Threat Hunting & Cyber Kill Chain */}
+                    <ThreatHuntingPanel incidentId={parseInt(incidentId)} incident={incident} />
+
+                    {/* ML Explainability (SHAP) */}
+                    <ShapPanel incidentId={parseInt(incidentId)} />
 
                     {/* Timeline */}
                     <div className="glass-card" style={{ padding: '24px' }}>

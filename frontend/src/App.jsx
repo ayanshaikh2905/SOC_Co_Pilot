@@ -6,10 +6,11 @@ import IncidentDetail from './pages/IncidentDetail';
 import LandingPage from './pages/LandingPage';
 import LogsPage from './pages/LogsPage';
 import ThreatsPage from './pages/ThreatsPage';
-import ArchitecturePage from './pages/ArchitecturePage';
 import SettingsPage from './pages/SettingsPage';
 import MitrePage from './pages/MitrePage';
+import NotificationsPage from './pages/NotificationsPage';
 import ProtectedRoute from './components/ProtectedRoute';
+import NotificationsToast from './components/NotificationsToast';
 
 export default function App() {
   const location = useLocation();
@@ -34,12 +35,14 @@ export default function App() {
           <Route path="/dashboard" element={<ProtectedRoute><Dashboard /></ProtectedRoute>} />
           <Route path="/incident/:incidentId" element={<ProtectedRoute><IncidentDetail /></ProtectedRoute>} />
           <Route path="/logs" element={<ProtectedRoute><LogsPage /></ProtectedRoute>} />
+          <Route path="/notifications" element={<ProtectedRoute><NotificationsPage /></ProtectedRoute>} />
           <Route path="/threats" element={<ProtectedRoute><ThreatsPage /></ProtectedRoute>} />
-          <Route path="/architecture" element={<ProtectedRoute><ArchitecturePage /></ProtectedRoute>} />
           <Route path="/settings" element={<ProtectedRoute><SettingsPage /></ProtectedRoute>} />
           <Route path="/mitre" element={<ProtectedRoute><MitrePage /></ProtectedRoute>} />
         </Routes>
       </main>
+
+      {!isLanding && <NotificationsToast />}
     </div>
   );
 }

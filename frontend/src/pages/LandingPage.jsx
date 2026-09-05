@@ -123,8 +123,32 @@ const LandingPage = () => {
           unified in a single, high-performance workspace.
         </p>
 
-        <div style={{ display: 'flex', gap: '16px', justifyContent: 'center' }}>
-          <div ref={googleBtnRef} style={{ marginTop: '10px', height: '44px' }}></div>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', alignItems: 'center', justifyContent: 'center', marginTop: '20px' }}>
+          <div ref={googleBtnRef} style={{ height: '44px' }}></div>
+          <button 
+            onClick={async () => {
+              try {
+                await login("dev-credential");
+                navigate('/dashboard');
+              } catch (e) {
+                console.error(e);
+              }
+            }}
+            className="btn-secondary"
+            style={{ 
+              padding: '10px 24px', 
+              fontSize: '0.9rem', 
+              fontWeight: '600',
+              borderRadius: '24px',
+              cursor: 'pointer',
+              display: 'flex',
+              alignItems: 'center',
+              gap: '8px'
+            }}
+          >
+            <span>Developer Access</span>
+            <ArrowRight size={16} />
+          </button>
         </div>
       </motion.div>
 

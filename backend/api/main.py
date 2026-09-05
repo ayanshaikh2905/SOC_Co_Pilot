@@ -13,8 +13,15 @@ Swagger UI:
     http://127.0.0.1:8000/docs
 """
 
-import logging
+import sys
 import os
+import logging
+
+# Ensure backend directory is on sys.path
+backend_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+if backend_dir not in sys.path:
+    sys.path.insert(0, backend_dir)
+
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
@@ -23,7 +30,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-from api.routers import alerts, auth, incidents, summary, chat, ws
+from api.routers import alerts, auth, incidents, summary, chat, ws, soar, explain, agents, threat_intel, simulator, notifications
 from api.state import load_pipeline
 
 # ── Logging config ─────────────────────────────────────────────────────────
@@ -46,20 +53,21 @@ async def lifespan(app: FastAPI):
 
 # ── App definition ─────────────────────────────────────────────────────────
 app = FastAPI(
-    title="SOC Co-Pilot API",
+    title="AI-Driven Autonomous SOC Platform API",
     description=(
-        "LLM-assisted Security Operations Center co-pilot. "
-        "Ingests Microsoft Security Incident data, correlates alerts, "
-        "applies SOC detection rules, and generates analyst-ready summaries."
+        "AI-Driven Autonomous SOC Platform with SIEM, SOAR, and Agentic AI. "
+        "Features: real-time log simulation, XGBoost incident classification, "
+        "SHAP explainability, LangGraph multi-agent orchestration, "
+        "SOAR playbook automation, and MITRE ATT&CK mapping."
     ),
-    version="1.0.0",
+    version="2.0.0",
     lifespan=lifespan,
 )
 
 # ── CORS (allow React frontend on localhost:5173) ──────────────────────────
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_origins=["*"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -72,12 +80,18 @@ app.include_router(alerts.router)
 app.include_router(summary.router)
 app.include_router(chat.router)
 app.include_router(ws.router)
+app.include_router(soar.router)
+app.include_router(explain.router)
+app.include_router(agents.router)
+app.include_router(threat_intel.router)
+app.include_router(simulator.router)
+app.include_router(notifications.router)
 
 
 # ── Health check ───────────────────────────────────────────────────────────
 @app.get("/health", tags=["Meta"], summary="Health check")
 def health():
-    return {"status": "ok", "service": "SOC Co-Pilot API", "version": "1.0.0"}
+    return {"status": "ok", "service": "AI SOC Platform API", "version": "2.0.0"}
 
 
 # ── Stats endpoint ─────────────────────────────────────────────────────────

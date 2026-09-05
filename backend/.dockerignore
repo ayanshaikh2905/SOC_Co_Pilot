@@ -1,0 +1,11 @@
+.pytest_cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+venv
+.venv
+.env
+pytest_output.txt
+server_log.txt
+tests_output.txt

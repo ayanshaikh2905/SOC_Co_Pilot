@@ -132,7 +132,9 @@ def get_incident(incident_id: int):
         highest_severity=fi.highest_severity,
     )
 
-from engine.generator import simulate_manual_attack
+from siem.simulator.simulator import simulate_manual_attack
+from siem.killchain import map_killchain, generate_kql, generate_sigma_rule
+
 
 @router.post("/simulate/{scenario}", summary="Trigger a simulated attack scenario")
 def trigger_simulation(scenario: str):
@@ -142,4 +144,27 @@ def trigger_simulation(scenario: str):
     """
     simulate_manual_attack(scenario)
     return {"status": "success", "scenario": scenario}
+
+
+@router.get("/{incident_id}/threat-hunting", summary="Get KQL, Sigma Rules, and Cyber Kill Chain for incident")
+def get_threat_hunting_artifacts(incident_id: int):
+    """
+    Returns Threat Hunting & Forensics artifacts for an incident:
+      - Sentinel KQL Query
+      - Sigma Rule YAML
+      - Cyber Kill Chain 7-stage mapping
+    """
+    all_fi = get_flagged_incidents()
+    fi = next((fi for fi in all_fi if fi.incident.IncidentId == incident_id), None)
+
+    if fi is None:
+        raise HTTPException(status_code=404, detail=f"Incident {incident_id} not found.")
+
+    inc = fi.incident
+    return {
+        "incident_id": incident_id,
+        "kql_query": generate_kql(inc),
+        "sigma_rule": generate_sigma_rule(inc),
+        "kill_chain": map_killchain(inc),
+    }
 

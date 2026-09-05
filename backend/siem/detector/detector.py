@@ -30,7 +30,7 @@ from collections import defaultdict
 from typing import List
 
 from data.schema import Alert, Incident, DetectionFlag, FlaggedIncident
-from engine.ml_engine import predict_incident_grade
+from ml.ml_engine import predict_incident_grade
 
 logger = logging.getLogger(__name__)
 

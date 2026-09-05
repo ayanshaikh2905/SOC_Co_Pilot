@@ -37,7 +37,7 @@ class MLEngine:
                 self._num_features = len(self.feature_names)
                 
                 self.is_loaded = True
-                logger.info(f"✅ ML Model loaded ({self._num_features} features).")
+                logger.info(f"[+] ML Model loaded ({self._num_features} features).")
             else:
                 logger.warning(f"ML Model files not found at {MODEL_PATH}")
         except Exception as e:

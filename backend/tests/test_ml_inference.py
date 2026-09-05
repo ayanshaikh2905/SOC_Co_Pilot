@@ -5,7 +5,7 @@ import os
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
 from data.schema import Alert, Incident
-from engine.ml_engine import predict_incident_grade
+from ml.ml_engine import predict_incident_grade
 
 def test_ml_prediction():
     # Create a dummy alert

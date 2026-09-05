@@ -1,0 +1,57 @@
+services:
+  # ── PostgreSQL Database Container ──────────────────────────────────────────
+  postgres:
+    image: postgres:15-alpine
+    container_name: soc_copilot_postgres
+    restart: always
+    environment:
+      POSTGRES_USER: soc_admin
+      POSTGRES_PASSWORD: soc_secure_password_123
+      POSTGRES_DB: soc_copilot_db
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U soc_admin -d soc_copilot_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # ── FastAPI Backend Server ────────────────────────────────────────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: soc_copilot_backend
+    restart: always
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://postgres:ShaikhAY%4029@host.docker.internal:5432/SOC_COPILOT
+      - LLM_PROVIDER=ollama
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+      - OLLAMA_MODEL=llama3:latest
+      - TI_MOCK_MODE=false
+      - VIRUSTOTAL_API_KEY=4275010e67eb6ea25423f380beacb461a83e0a231a8f5ea8c929f096b6059b19
+      - ABUSEIPDB_API_KEY=a5744a281d02100c091b756646196980342ff7f8d5ffba522d3f48068dbf0cd93bc98e97f34bce32
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  # ── React Frontend Dashboard ──────────────────────────────────────────────
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: soc_copilot_frontend
+    restart: always
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:

@@ -10,12 +10,16 @@ import {
   Activity,
   Network,
   LogOut,
-  Target
+  Target,
+  Bell
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import { useWebSocket } from '../hooks/useWebSocket';
 
 const Sidebar = () => {
   const { user, logout } = useAuth();
+  const { unreadCount } = useWebSocket();
+
   return (
     <aside className="sidebar">
       <div className="sidebar-logo">
@@ -26,8 +30,34 @@ const Sidebar = () => {
       <nav style={{ flex: 1 }}>
         <SidebarLink to="/dashboard" icon={<LayoutDashboard size={20} />} label="Analytics" />
         <SidebarLink to="/logs" icon={<Database size={20} />} label="Raw Logs" />
+        <SidebarLink 
+          to="/notifications" 
+          icon={
+            <div style={{ position: 'relative', display: 'flex', alignItems: 'center' }}>
+              <Bell size={20} />
+              {unreadCount > 0 && (
+                <span style={{
+                  position: 'absolute',
+                  top: '-5px',
+                  right: '-7px',
+                  background: '#ef4444',
+                  color: 'white',
+                  fontSize: '0.65rem',
+                  fontWeight: '800',
+                  padding: '2px 5px',
+                  borderRadius: '10px',
+                  lineHeight: 1,
+                  boxShadow: '0 0 8px rgba(239, 68, 68, 0.8)',
+                  animation: 'pulseBadge 2s infinite'
+                }}>
+                  {unreadCount > 99 ? '99+' : unreadCount}
+                </span>
+              )}
+            </div>
+          } 
+          label="Notifications" 
+        />
         <SidebarLink to="/threats" icon={<Activity size={20} />} label="Threat Intel" />
-        <SidebarLink to="/architecture" icon={<Network size={20} />} label="Architecture" />
         <SidebarLink to="/mitre" icon={<Target size={20} />} label="MITRE ATT&CK" />
       </nav>
 

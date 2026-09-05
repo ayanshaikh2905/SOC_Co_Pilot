@@ -26,7 +26,7 @@ router = APIRouter(prefix="/incidents", tags=["LLM Summarization"])
     response_model=LLMSummaryResponse,
     summary="Generate an LLM-powered incident summary",
 )
-def summarize_incident(incident_id: int):
+async def summarize_incident(incident_id: int):
     """
     Builds a structured prompt from the incident's alerts and detection flags,
     sends it to the configured LLM (Gemini or OpenAI), and returns a parsed
@@ -46,7 +46,7 @@ def summarize_incident(incident_id: int):
 
     # Call LLM (run async in sync context)
     try:
-        raw_response = asyncio.run(get_summary(prompt))
+        raw_response = await get_summary(prompt)
     except Exception as exc:
         logger.error("LLM call failed for incident %d: %s", incident_id, exc)
         raise HTTPException(status_code=502, detail=f"LLM call failed: {exc}")

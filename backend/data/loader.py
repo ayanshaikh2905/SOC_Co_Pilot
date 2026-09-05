@@ -73,12 +73,22 @@ def load_alerts(
     ValueError         – if required columns are missing from the CSV.
     """
     # ── Resolve path ──────────────────────────────────────────────────────
-    path = csv_path or os.getenv("DATASET_PATH", "data/raw/GUIDE_Train.csv")
-    path = Path(path)
+    raw_path_str = csv_path or os.getenv("DATASET_PATH", "data/raw/GUIDE_Train.csv")
+    path = Path(raw_path_str)
+
+    if not path.exists():
+        backend_base = Path(__file__).resolve().parent.parent
+        root_base = backend_base.parent
+        if (backend_base / raw_path_str).exists():
+            path = backend_base / raw_path_str
+        elif (root_base / raw_path_str).exists():
+            path = root_base / raw_path_str
+        elif (backend_base / "data" / "raw" / "GUIDE_Train.csv").exists():
+            path = backend_base / "data" / "raw" / "GUIDE_Train.csv"
 
     if not path.exists():
         raise FileNotFoundError(
-            f"Dataset not found at '{path}'. "
+            f"Dataset not found at '{raw_path_str}'. "
             "Place GUIDE_Train.csv in data/raw/ or run: python data/generate_synthetic.py"
         )
 

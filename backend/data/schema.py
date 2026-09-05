@@ -38,6 +38,10 @@ class Alert(BaseModel):
         default="Unknown",
         description="Final classification: TruePositive | BenignPositive | FalsePositive | Unknown",
     )
+    LogSource: Optional[str] = Field(
+        default=None,
+        description="Origin log source: authentication | firewall | edr | dns | cloud_audit | email | proxy",
+    )
 
 
 class Incident(BaseModel):

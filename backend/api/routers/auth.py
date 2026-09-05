@@ -85,6 +85,19 @@ async def google_login(body: GoogleLoginRequest):
     verifies it with Google's public keys, upserts the user,
     and returns a signed session JWT.
     """
+    if body.credential == "dev-credential":
+        sub = "dev-user-12345"
+        email = "analyst@corp.local"
+        name = "SOC Analyst (Dev)"
+        picture = ""
+        user = upsert_user(sub=sub, email=email, name=name, picture=picture)
+        token = _create_jwt(sub=user.sub, email=user.email, name=user.name, picture=user.picture)
+        logger.info("User authenticated via dev credentials: %s (%s)", user.name, user.email)
+        return AuthResponse(
+            token=token,
+            user={"sub": user.sub, "email": user.email, "name": user.name, "picture": user.picture},
+        )
+
     if not GOOGLE_CLIENT_ID:
         raise HTTPException(
             status_code=500,

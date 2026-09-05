@@ -144,7 +144,7 @@ def generate(num_incidents: int = 200) -> None:
         writer.writeheader()
         writer.writerows(all_rows)
 
-    print(f"✅  Generated {len(all_rows)} alert rows across {num_incidents} incidents")
+    print(f"[+] Generated {len(all_rows)} alert rows across {num_incidents} incidents")
     print(f"    Saved to: {OUTPUT_PATH.resolve()}")
 
 
